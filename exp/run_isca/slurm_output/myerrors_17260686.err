@@ -1,0 +1,4 @@
+2025-05-28 14:09:35,869 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-05-28 14:09:37,141 - isca - INFO - SOCRATES compilation disabled.
+2025-05-28 14:09:37,188 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run'
+2025-05-28 14:09:37,191 - isca - WARNING - Data for run 1 already exists but overwrite_data is False. Stopping.

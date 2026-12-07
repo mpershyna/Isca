@@ -1,0 +1,240 @@
+2025-06-12 12:32:39,739 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-06-12 12:32:42,501 - isca - INFO - SOCRATES compilation disabled.
+2025-06-12 12:32:42,566 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-06-12 12:32:42,603 - isca - INFO - Running compiler
+2025-06-12 12:32:42,644 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-12 12:32:44,601 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-06-12 12:33:03,689 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-06-12 12:33:04,812 - isca - INFO - make: Nothing to be done for 'all'.
+2025-06-12 12:33:05,201 - isca - INFO - make: 'isca.x' is up to date.
+2025-06-12 12:33:05,203 - isca - INFO - Compilation complete.
+2025-06-12 12:33:05,383 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run'
+2025-06-12 12:33:09,063 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run/input.nml'
+2025-06-12 12:33:09,069 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run/field_table'
+2025-06-12 12:33:09,140 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run/diag_table'
+2025-06-12 12:33:09,294 - isca - INFO - Running without restart file
+2025-06-12 12:33:09,315 - isca - INFO - Beginning run 1
+2025-06-12 12:33:09,329 - isca - INFO - process running as 2222137
+2025-06-12 12:33:09,339 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,666 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:12,667 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-12 12:33:13,556 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-06-12 12:33:13,557 - isca - DEBUG - &MPP_IO_NML
+2025-06-12 12:33:13,557 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-06-12 12:33:13,557 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-06-12 12:33:13,557 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-06-12 12:33:13,557 - isca - DEBUG - SHUFFLE =           0,
+2025-06-12 12:33:13,557 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-06-12 12:33:13,557 - isca - DEBUG - /
+2025-06-12 12:33:13,559 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-06-12 12:33:13,559 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-06-12 12:33:13,590 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-06-12 12:33:13,600 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-06-12 12:33:13,600 - isca - DEBUG - X-AXIS =  128
+2025-06-12 12:33:13,600 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-06-12 12:33:13,630 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,647 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,653 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Frierson Quasi-Equilibrium convection scheme.
+2025-06-12 12:33:13,654 - isca - DEBUG - Entered land_option=input
+2025-06-12 12:33:13,702 - isca - DEBUG - 
+2025-06-12 12:33:13,702 - isca - WARNING - WARNING from PE    1: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,702 - isca - DEBUG - 
+2025-06-12 12:33:13,702 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - WARNING - WARNING from PE    2: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - WARNING - WARNING from PE    3: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - WARNING - WARNING from PE    5: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - WARNING - WARNING from PE    6: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - DEBUG - 
+2025-06-12 12:33:13,703 - isca - WARNING - WARNING from PE    7: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - WARNING - WARNING from PE    8: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - WARNING - WARNING from PE    9: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - WARNING - WARNING from PE   10: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,704 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - WARNING - WARNING from PE   11: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - WARNING - WARNING from PE   13: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - WARNING - WARNING from PE   14: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - WARNING - WARNING from PE   15: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,705 - isca - WARNING - WARNING from PE    4: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,705 - isca - DEBUG - 
+2025-06-12 12:33:13,706 - isca - DEBUG - 
+2025-06-12 12:33:13,706 - isca - WARNING - WARNING from PE   12: mixed_layer: mixed_layer restart file not found - initializing from lowest model level temp
+2025-06-12 12:33:13,706 - isca - DEBUG - 
+2025-06-12 12:33:13,707 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,707 - isca - DEBUG - 
+2025-06-12 12:33:13,707 - isca - DEBUG - FATAL from PE    1: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,707 - isca - DEBUG - 
+2025-06-12 12:33:13,707 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,707 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,707 - isca - DEBUG - 
+2025-06-12 12:33:13,707 - isca - DEBUG - FATAL from PE    3: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,707 - isca - DEBUG - 
+2025-06-12 12:33:13,707 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,707 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - FATAL from PE    4: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - FATAL from PE    7: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - FATAL from PE    8: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,708 - isca - DEBUG - FATAL from PE   11: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,708 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - FATAL from PE   13: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - FATAL from PE   14: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - FATAL from PE    2: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,709 - isca - DEBUG - 
+2025-06-12 12:33:13,709 - isca - DEBUG - FATAL from PE    5: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,710 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,710 - isca - DEBUG - FATAL from PE    6: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,710 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,710 - isca - DEBUG - FATAL from PE    9: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,710 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,710 - isca - DEBUG - FATAL from PE   10: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,710 - isca - DEBUG - 
+2025-06-12 12:33:13,711 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,711 - isca - DEBUG - 
+2025-06-12 12:33:13,711 - isca - DEBUG - FATAL from PE   15: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,711 - isca - DEBUG - 
+2025-06-12 12:33:13,711 - isca - DEBUG - qe_moist_convection: LCL calculation did not converge. Precision not achieved.
+2025-06-12 12:33:13,711 - isca - DEBUG - 
+2025-06-12 12:33:13,711 - isca - DEBUG - FATAL from PE   12: qe_moist_convection: lcl_temp
+2025-06-12 12:33:13,711 - isca - DEBUG - 
+2025-06-12 12:33:13,711 - isca - DEBUG - Abort(1) on node 1 (rank 1 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 1
+2025-06-12 12:33:13,711 - isca - DEBUG - Abort(1) on node 14 (rank 14 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 14
+2025-06-12 12:33:13,711 - isca - DEBUG - Abort(1) on node 3 (rank 3 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 3
+2025-06-12 12:33:13,711 - isca - DEBUG - Abort(1) on node 4 (rank 4 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 4
+2025-06-12 12:33:13,711 - isca - DEBUG - Abort(1) on node 7 (rank 7 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 7
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 8 (rank 8 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 8
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 9 (rank 9 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 9
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 10 (rank 10 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 10
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 11 (rank 11 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 11
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 13 (rank 13 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 13
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 15 (rank 15 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 15
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 2 (rank 2 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 2
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 5 (rank 5 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 5
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 6 (rank 6 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 6
+2025-06-12 12:33:13,712 - isca - DEBUG - Abort(1) on node 12 (rank 12 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 12
+Exception in thread background thread for pid 2222137:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+2025-06-12 12:33:13,970 - isca - ERROR - Run 1 failed. See log for details.
+2025-06-12 12:33:13,970 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 285, in run
+    proc.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask8/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/run_isca/./isca", line 51, in <module>
+    exp.run(1, use_restart=False, num_cores=args.num_cores)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 299, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

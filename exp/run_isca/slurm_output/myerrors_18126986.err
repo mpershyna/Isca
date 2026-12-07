@@ -1,0 +1,12 @@
+2025-06-05 12:26:41,461 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-06-05 12:26:49,615 - isca - INFO - SOCRATES compilation disabled.
+2025-06-05 12:26:49,662 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-06-05 12:26:49,686 - isca - INFO - Running compiler
+2025-06-05 12:26:49,707 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-05 12:26:50,905 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-06-05 12:27:09,051 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-06-05 12:27:09,900 - isca - INFO - make: Nothing to be done for 'all'.
+2025-06-05 12:27:10,128 - isca - INFO - make: 'isca.x' is up to date.
+2025-06-05 12:27:10,129 - isca - INFO - Compilation complete.
+2025-06-05 12:27:10,169 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run'
+2025-06-05 12:27:10,171 - isca - WARNING - Data for run 1 already exists but overwrite_data is False. Stopping.

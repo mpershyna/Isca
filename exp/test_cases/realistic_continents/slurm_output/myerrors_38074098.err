@@ -1,0 +1,179 @@
+2025-09-30 15:46:34,510 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-09-30 15:46:37,159 - isca - INFO - SOCRATES compilation disabled.
+2025-09-30 15:46:37,251 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run'
+2025-09-30 15:46:37,323 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-09-30 15:46:37,364 - isca - INFO - Running compiler
+2025-09-30 15:46:37,397 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-30 15:46:38,622 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-09-30 15:46:55,728 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-09-30 15:46:56,717 - isca - INFO - make: Nothing to be done for 'all'.
+2025-09-30 15:46:56,988 - isca - INFO - make: 'isca.x' is up to date.
+2025-09-30 15:46:56,990 - isca - INFO - Compilation complete.
+2025-09-30 15:46:57,031 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run'
+2025-09-30 15:47:00,517 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run/input.nml'
+2025-09-30 15:47:00,528 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run/field_table'
+2025-09-30 15:47:00,578 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run/diag_table'
+2025-09-30 15:47:00,705 - isca - INFO - Running without restart file
+2025-09-30 15:47:00,723 - isca - INFO - Beginning run 1
+2025-09-30 15:47:00,734 - isca - INFO - process running as 611033
+2025-09-30 15:47:00,746 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,003 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:03,004 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 15:47:04,239 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-09-30 15:47:04,240 - isca - DEBUG - &MPP_IO_NML
+2025-09-30 15:47:04,241 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-09-30 15:47:04,241 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-09-30 15:47:04,241 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-09-30 15:47:04,241 - isca - DEBUG - SHUFFLE =           0,
+2025-09-30 15:47:04,241 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-09-30 15:47:04,241 - isca - DEBUG - /
+2025-09-30 15:47:04,243 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-09-30 15:47:04,245 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-09-30 15:47:04,321 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-09-30 15:47:04,368 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-09-30 15:47:04,369 - isca - DEBUG - X-AXIS =  128
+2025-09-30 15:47:04,369 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-09-30 15:47:04,393 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,478 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,479 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,480 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,482 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Frierson Quasi-Equilibrium convection scheme.
+2025-09-30 15:47:04,482 - isca - DEBUG - Entered land_option=input
+2025-09-30 15:47:04,517 - isca - DEBUG - 
+2025-09-30 15:47:04,517 - isca - DEBUG - FATAL from PE    0: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,517 - isca - DEBUG - 
+2025-09-30 15:47:04,517 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    0: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    1: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    2: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    3: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    4: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    5: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - 
+2025-09-30 15:47:04,518 - isca - DEBUG - FATAL from PE    9: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE   10: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE   11: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE   12: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE   14: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE   15: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE    7: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - 
+2025-09-30 15:47:04,519 - isca - DEBUG - FATAL from PE    8: idealized_moist_phys: Land file contains data on a  256 by  128 grid, but atmos model grid is  128 by   64
+2025-09-30 15:47:04,520 - isca - DEBUG - 
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 0 (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 0
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 1 (rank 1 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 1
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 4 (rank 4 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 4
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 9 (rank 9 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 9
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 10 (rank 10 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 10
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 12 (rank 12 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 12
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 14 (rank 14 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 14
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 15 (rank 15 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 15
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 2 (rank 2 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 2
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 3 (rank 3 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 3
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 5 (rank 5 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 5
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 8 (rank 8 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 8
+2025-09-30 15:47:04,520 - isca - DEBUG - Abort(1) on node 11 (rank 11 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 11
+Exception in thread background thread for pid 611033:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+2025-09-30 15:47:04,631 - isca - ERROR - Run 1 failed. See log for details.
+2025-09-30 15:47:04,631 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 285, in run
+    proc.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width3rows_128x256_co2300/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 94, in <module>
+    exp.run(1, use_restart=False, num_cores=NCORES)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 299, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

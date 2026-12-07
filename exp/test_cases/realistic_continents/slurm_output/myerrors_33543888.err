@@ -1,0 +1,240 @@
+2025-09-04 20:44:17,652 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-09-04 20:44:18,598 - isca - INFO - SOCRATES compilation disabled.
+2025-09-04 20:44:18,615 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-09-04 20:44:18,628 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_midlatitude_1gaps_light_co2480/run'
+2025-09-04 20:44:18,659 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-09-04 20:44:18,676 - isca - INFO - Running compiler
+2025-09-04 20:44:18,687 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-04 20:44:19,390 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-09-04 20:44:20,772 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-09-04 20:44:20,826 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/mpp/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/mpp/mpp_io.F90
+2025-09-04 20:44:20,918 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:20,918 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:21,165 - isca - INFO - Using 8-byte addressing
+2025-09-04 20:44:21,165 - isca - INFO - Using PURE
+2025-09-04 20:44:21,165 - isca - INFO - Converting pointers to allocatable components
+2025-09-04 20:44:33,831 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/fms	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/fms/fms_io.F90
+2025-09-04 20:44:33,849 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:33,849 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:33,901 - isca - INFO - Using 8-byte addressing
+2025-09-04 20:44:33,901 - isca - INFO - Using PURE
+2025-09-04 20:44:33,901 - isca - INFO - Converting pointers to allocatable components
+2025-09-04 20:44:39,464 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/memutils/memutils.F90
+2025-09-04 20:44:39,508 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:39,508 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:39,608 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/fms/fms.F90
+2025-09-04 20:44:39,638 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:39,639 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:39,803 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/constants/constants.F90
+2025-09-04 20:44:39,954 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:39,954 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:40,048 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/time_manager/time_manager.F90
+2025-09-04 20:44:40,079 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:40,079 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:41,058 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/time_interp/time_interp.F90
+2025-09-04 20:44:41,078 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:41,078 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:41,296 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/axis_utils/axis_utils.F90
+2025-09-04 20:44:41,319 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:41,319 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:41,801 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/sat_vapor_pres/sat_vapor_pres.F90
+2025-09-04 20:44:41,835 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:41,835 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:42,529 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_data.F90
+2025-09-04 20:44:42,549 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:42,549 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:42,589 - isca - INFO - Using 8-byte addressing
+2025-09-04 20:44:42,589 - isca - INFO - Using PURE
+2025-09-04 20:44:42,589 - isca - INFO - Converting pointers to allocatable components
+2025-09-04 20:44:42,631 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_axis.F90
+2025-09-04 20:44:42,658 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:42,658 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:42,970 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_output.F90
+2025-09-04 20:44:43,034 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:43,034 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:43,292 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_grid.F90
+2025-09-04 20:44:43,310 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:43,311 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:43,349 - isca - INFO - Using 8-byte addressing
+2025-09-04 20:44:43,349 - isca - INFO - Using PURE
+2025-09-04 20:44:43,349 - isca - INFO - Converting pointers to allocatable components
+2025-09-04 20:44:44,031 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_util.F90
+2025-09-04 20:44:44,061 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:44,061 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:45,065 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_table.F90
+2025-09-04 20:44:45,083 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:45,083 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:45,301 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/diag_manager/diag_manager.F90
+2025-09-04 20:44:45,318 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:45,318 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:45,364 - isca - INFO - Using 8-byte addressing
+2025-09-04 20:44:45,364 - isca - INFO - Using PURE
+2025-09-04 20:44:45,364 - isca - INFO - Converting pointers to allocatable components
+2025-09-04 20:44:50,387 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/field_manager	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/field_manager/field_manager.F90
+2025-09-04 20:44:50,406 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:50,406 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:52,188 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/tracer_manager/tracer_manager.F90
+2025-09-04 20:44:52,208 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:52,208 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:44:52,256 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/tracer_manager/tracer_manager.F90(887): remark #8291: Recommended relationship between field width 'W' and the number of fractional digits 'D' in this edit descriptor is 'W>=D+7'.
+2025-09-04 20:44:52,257 - isca - INFO - 901 FORMAT(E12.6,1x,E12.6)
+2025-09-04 20:44:52,257 - isca - INFO - ------------^
+2025-09-04 20:44:52,257 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/tracer_manager/tracer_manager.F90(887): remark #8291: Recommended relationship between field width 'W' and the number of fractional digits 'D' in this edit descriptor is 'W>=D+7'.
+2025-09-04 20:44:52,257 - isca - INFO - 901 FORMAT(E12.6,1x,E12.6)
+2025-09-04 20:44:52,257 - isca - INFO - ---------------------^
+2025-09-04 20:44:52,257 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/tracer_manager/tracer_manager.F90(886): remark #8291: Recommended relationship between field width 'W' and the number of fractional digits 'D' in this edit descriptor is 'W>=D+7'.
+2025-09-04 20:44:52,257 - isca - INFO - 900 FORMAT(A,2(1x,E12.6))
+2025-09-04 20:44:52,257 - isca - INFO - -------------------^
+2025-09-04 20:44:52,257 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/tracer_manager/tracer_manager.F90(1202): remark #8291: Recommended relationship between field width 'W' and the number of fractional digits 'D' in this edit descriptor is 'W>=D+7'.
+2025-09-04 20:44:52,257 - isca - INFO - 700 FORMAT (3A,E12.6,A,F10.6)
+2025-09-04 20:44:52,257 - isca - INFO - ------------------^
+2025-09-04 20:44:52,838 - isca - INFO - mpiifort -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/ras/ras.f90
+2025-09-04 20:44:52,855 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:44:52,855 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:01,678 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/horiz_interp/horiz_interp_type.F90
+2025-09-04 20:45:01,698 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:01,698 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:01,998 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/horiz_interp/horiz_interp_conserve.F90
+2025-09-04 20:45:02,014 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:02,014 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:03,943 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/horiz_interp/horiz_interp_bicubic.F90
+2025-09-04 20:45:03,960 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:03,960 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:04,851 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/horiz_interp/horiz_interp.F90
+2025-09-04 20:45:04,867 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:04,867 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:05,844 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/shallow_conv/shallow_conv.F90
+2025-09-04 20:45:05,860 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:05,860 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:08,257 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/tools/gauss_and_legendre.F90
+2025-09-04 20:45:08,275 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:08,275 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:08,455 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/tools/spherical_fourier.F90
+2025-09-04 20:45:08,472 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:08,472 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:09,263 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/fft/fft99.F90
+2025-09-04 20:45:09,280 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:09,280 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:09,947 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/fft/fft.F90
+2025-09-04 20:45:09,964 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:09,964 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:10,331 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/tools/grid_fourier.F90
+2025-09-04 20:45:10,348 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:10,348 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:10,656 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/tools/transforms.F90
+2025-09-04 20:45:10,674 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:10,674 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:12,186 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/init/spectral_initialize_fields.F90
+2025-09-04 20:45:12,204 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:12,204 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:12,510 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/init/ic_from_external_file.F90
+2025-09-04 20:45:12,526 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:12,526 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:12,651 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/init/topog_regularization.F90
+2025-09-04 20:45:12,666 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:12,666 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:13,447 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/init/spectral_init_cond.F90
+2025-09-04 20:45:13,463 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:13,463 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:13,924 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/model/implicit.F90
+2025-09-04 20:45:13,940 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:13,940 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:15,431 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/mpp/test_mpp_domains.F90
+2025-09-04 20:45:15,447 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:15,447 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:15,539 - isca - INFO - mpiifort -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/astronomy/astronomy.f90
+2025-09-04 20:45:15,554 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:15,554 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:17,380 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_shared/interpolator/interpolator.F90
+2025-09-04 20:45:17,398 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:17,398 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:17,441 - isca - INFO - Using 8-byte addressing
+2025-09-04 20:45:17,441 - isca - INFO - Using PURE
+2025-09-04 20:45:17,442 - isca - INFO - Converting pointers to allocatable components
+2025-09-04 20:45:23,985 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/two_stream_gray_rad/two_stream_gray_rad.F90
+2025-09-04 20:45:24,001 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:24,001 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:27,522 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/field_manager/fm_util.F90
+2025-09-04 20:45:27,539 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:27,539 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:28,584 - isca - INFO - mpiifort -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/cg_drag/cg_drag.f90
+2025-09-04 20:45:28,601 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:28,601 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:29,451 - isca - INFO - mpiifort -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/topo_drag/topo_drag.f90
+2025-09-04 20:45:29,468 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:29,469 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:29,527 - isca - INFO - mpiifort -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/damping_driver/damping_driver.f90
+2025-09-04 20:45:29,542 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:29,542 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:31,486 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/init/jablonowski_2006.F90
+2025-09-04 20:45:31,503 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:31,503 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:32,297 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/include	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/shared/fms/test_fms_io.F90
+2025-09-04 20:45:32,314 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:32,314 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:32,411 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/rrtm_radiation/rrtm_radiation.F90
+2025-09-04 20:45:32,428 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-09-04 20:45:32,428 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-09-04 20:45:32,497 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/rrtm_radiation/rrtm_radiation.F90(245): error #7005: Error in reading the compiled module file.   [TIME_MANAGER_MOD]
+2025-09-04 20:45:32,497 - isca - INFO - use time_manager_mod, only: time_type, length_of_day, get_time
+2025-09-04 20:45:32,497 - isca - INFO - --------------^
+2025-09-04 20:45:32,497 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/rrtm_radiation/rrtm_radiation.F90(255): error #6406: Conflicting attributes or multiple declaration of name.   [TIME_TYPE]
+2025-09-04 20:45:32,497 - isca - INFO - type(time_type), intent(in)       :: Time, Time_step
+2025-09-04 20:45:32,497 - isca - INFO - ---------------^
+2025-09-04 20:45:32,498 - isca - INFO - /tmp/ifortaAS4qD.i90(1167): catastrophic error: FATAL ERROR - conflict or recursive module USE.
+2025-09-04 20:45:32,503 - isca - INFO - compilation aborted for /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_param/rrtm_radiation/rrtm_radiation.F90 (code 1)
+2025-09-04 20:45:32,504 - isca - INFO - make: *** [Makefile:295: rrtm_radiation.o] Error 1
+2025-09-04 20:45:32,504 - isca - INFO - ERROR: mkmf failed for isca.x
+Exception in thread background thread for pid 1193821:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/compile.sh
+
+  STDOUT:
+loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+......................................................................................................................................................................................................... Makefile is ready.
+mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mp... (33540 more, please see e.stdout)
+
+  STDERR:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 81, in <module>
+    cb.compile()  # compile the source code to working directory $GFDL_WORK/codebase
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/codebase.py", line 281, in compile
+    for line in sh.bash(P(self.builddir, 'compile.sh'), _iter=True, _err_to_out=True):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 879, in __next__
+    self.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/compile.sh
+
+  STDOUT:
+loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+......................................................................................................................................................................................................... Makefile is ready.
+mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c -I/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mp... (33540 more, please see e.stdout)
+
+  STDERR:
+

@@ -1,0 +1,10 @@
+2025-09-04 22:15:59,114 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+Traceback (most recent call last):
+  File "realistic_continents_variable_qflux_modified.py", line 7, in <module>
+    from isca import IscaCodeBase, DiagTable, Experiment, Namelist, GFDL_BASE
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/__init__.py", line 85, in <module>
+    from isca.experiment import Experiment, DiagTable, Namelist, FailedRunError
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 71
+    print(f'self.workdir in experiment.py is {self.workdir}')
+                                                           ^
+SyntaxError: invalid syntax

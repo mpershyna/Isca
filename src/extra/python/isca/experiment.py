@@ -68,6 +68,7 @@ class Experiment(Logger, EventEmitter):
         # executable directory, restart file storage, and
         # output data directory.
         self.workdir = P(workbase, 'experiment', self.name)
+        print(f'self.workdir in experiment.py is {self.workdir}')
         self.rundir = P(self.workdir, 'run')          # temporary area an individual run will be performed
         self.datadir = P(database, self.name)        # where run data will be moved to upon completion
         self.restartdir = P(self.datadir, 'restarts') # where restarts will be stored
@@ -195,7 +196,7 @@ class Experiment(Logger, EventEmitter):
 
     @destructive
     @useworkdir
-    def run(self, i, restart_file=None, use_restart=True, multi_node=False, num_cores=8, overwrite_data=False, save_run=False, run_idb=False, nice_score=0, mpirun_opts=''):
+    def run(self, i, restart_file=None, use_restart=False, multi_node=False, num_cores=8, overwrite_data=False, save_run=False, run_idb=False, nice_score=0, mpirun_opts=''):
         """Run the model.0
             `num_cores`: Number of mpi cores to distribute over.
             `restart_file` (optional): A path to a valid restart archive.  If None and `use_restart=True`,

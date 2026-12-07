@@ -1,0 +1,155 @@
+2025-05-21 15:23:13,039 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-05-21 15:23:14,962 - isca - INFO - RRTM compilation disabled.
+2025-05-21 15:23:14,962 - isca - INFO - SOCRATES compilation disabled.
+2025-05-21 15:23:15,007 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/held_suarez/path_names'
+2025-05-21 15:23:15,030 - isca - INFO - Running compiler
+2025-05-21 15:23:15,053 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-21 15:23:16,007 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/held_suarez/path_names
+2025-05-21 15:23:28,699 - isca - INFO - ................................................................................................................................ Makefile is ready.
+2025-05-21 15:23:29,419 - isca - INFO - make: Nothing to be done for 'all'.
+2025-05-21 15:23:29,596 - isca - INFO - make: 'held_suarez.x' is up to date.
+2025-05-21 15:23:29,597 - isca - INFO - Compilation complete.
+2025-05-21 15:23:29,670 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run'
+2025-05-21 15:23:32,536 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/input.nml'
+2025-05-21 15:23:32,540 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/field_table'
+2025-05-21 15:23:32,573 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/diag_table'
+2025-05-21 15:23:32,577 - isca - INFO - Running without restart file
+2025-05-21 15:23:32,591 - isca - INFO - Beginning run 1
+2025-05-21 15:23:32,599 - isca - INFO - process running as 1461386
+2025-05-21 15:23:32,604 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,085 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,090 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,090 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:34,090 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-21 15:23:37,424 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-05-21 15:23:37,446 - isca - DEBUG - &MPP_IO_NML
+2025-05-21 15:23:37,446 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-05-21 15:23:37,446 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-05-21 15:23:37,446 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-05-21 15:23:37,446 - isca - DEBUG - SHUFFLE =           0,
+2025-05-21 15:23:37,446 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-05-21 15:23:37,446 - isca - DEBUG - /
+2025-05-21 15:23:37,464 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-05-21 15:23:37,464 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-05-21 15:23:37,687 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-05-21 15:23:37,727 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-05-21 15:23:37,727 - isca - DEBUG - X-AXIS =  128
+2025-05-21 15:23:37,727 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-05-21 15:23:44,959 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-05-21 15:45:27,153 - isca - DEBUG - Integration completed through 2000 Jan  2   0: 0: 0
+2025-05-21 16:07:24,892 - isca - DEBUG - Integration completed through 2000 Jan  3   0: 0: 0
+2025-05-21 16:27:52,748 - isca - DEBUG - Integration completed through 2000 Jan  4   0: 0: 0
+2025-05-21 16:49:34,395 - isca - DEBUG - Integration completed through 2000 Jan  5   0: 0: 0
+2025-05-21 17:10:45,306 - isca - DEBUG - Integration completed through 2000 Jan  6   0: 0: 0
+2025-05-21 17:32:41,287 - isca - DEBUG - Integration completed through 2000 Jan  7   0: 0: 0
+2025-05-21 17:54:34,463 - isca - DEBUG - Integration completed through 2000 Jan  8   0: 0: 0
+2025-05-21 18:15:46,567 - isca - DEBUG - Integration completed through 2000 Jan  9   0: 0: 0
+2025-05-21 18:37:36,660 - isca - DEBUG - Integration completed through 2000 Jan 10   0: 0: 0
+2025-05-21 18:59:29,709 - isca - DEBUG - Integration completed through 2000 Jan 11   0: 0: 0
+2025-05-21 19:22:23,604 - isca - DEBUG - Integration completed through 2000 Jan 12   0: 0: 0
+2025-05-21 19:43:52,824 - isca - DEBUG - Integration completed through 2000 Jan 13   0: 0: 0
+2025-05-21 20:05:26,768 - isca - DEBUG - Integration completed through 2000 Jan 14   0: 0: 0
+2025-05-21 20:26:46,311 - isca - DEBUG - Integration completed through 2000 Jan 15   0: 0: 0
+2025-05-21 20:48:12,575 - isca - DEBUG - Integration completed through 2000 Jan 16   0: 0: 0
+2025-05-21 21:09:45,118 - isca - DEBUG - Integration completed through 2000 Jan 17   0: 0: 0
+2025-05-21 21:31:16,366 - isca - DEBUG - Integration completed through 2000 Jan 18   0: 0: 0
+2025-05-21 21:52:59,138 - isca - DEBUG - Integration completed through 2000 Jan 19   0: 0: 0
+2025-05-21 22:14:40,930 - isca - DEBUG - Integration completed through 2000 Jan 20   0: 0: 0
+2025-05-21 22:36:14,573 - isca - DEBUG - Integration completed through 2000 Jan 21   0: 0: 0
+2025-05-21 22:58:23,273 - isca - DEBUG - Integration completed through 2000 Jan 22   0: 0: 0
+2025-05-21 23:20:09,301 - isca - DEBUG - Integration completed through 2000 Jan 23   0: 0: 0
+2025-05-21 23:41:53,486 - isca - DEBUG - Integration completed through 2000 Jan 24   0: 0: 0
+2025-05-22 00:03:16,296 - isca - DEBUG - Integration completed through 2000 Jan 25   0: 0: 0
+2025-05-22 00:24:25,494 - isca - DEBUG - Integration completed through 2000 Jan 26   0: 0: 0
+2025-05-22 00:46:01,571 - isca - DEBUG - Integration completed through 2000 Jan 27   0: 0: 0
+2025-05-22 01:07:42,101 - isca - DEBUG - Integration completed through 2000 Jan 28   0: 0: 0
+2025-05-22 01:28:46,353 - isca - DEBUG - Integration completed through 2000 Jan 29   0: 0: 0
+2025-05-22 01:50:32,872 - isca - DEBUG - Integration completed through 2000 Jan 30   0: 0: 0
+2025-05-22 02:12:00,178 - isca - DEBUG - Integration completed through 2000 Feb  1   0: 0: 0
+2025-05-22 02:12:00,669 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     204800.
+2025-05-22 02:12:03,357 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=       25600
+2025-05-22 02:12:03,485 - isca - DEBUG - 
+2025-05-22 02:12:03,485 - isca - DEBUG - Tabulating mpp_clock statistics across     16 PEs...
+2025-05-22 02:12:03,485 - isca - DEBUG - 
+2025-05-22 02:12:03,485 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-05-22 02:12:03,934 - isca - DEBUG - Total runtime                     38906.142755  38906.414482  38906.284749      0.082164  1.000     0     0    15
+2025-05-22 02:12:04,104 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-05-22 02:12:04,749 - isca - INFO - Run 1 complete
+2025-05-22 02:12:08,267 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-05-22 02:12:10,281 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/restarts/res0001.tar.gz
+2025-05-22 02:12:10,307 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/run0001/input.nml'
+2025-05-22 02:12:10,313 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/run0001/field_table'
+2025-05-22 02:12:10,337 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/run0001/diag_table'
+2025-05-22 02:12:13,339 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run'
+2025-05-22 02:12:13,366 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run'
+2025-05-22 02:12:13,966 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/input.nml'
+2025-05-22 02:12:13,981 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/field_table'
+2025-05-22 02:12:13,998 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/diag_table'
+2025-05-22 02:12:14,021 - isca - INFO - Using restart file '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/restarts/res0001.tar.gz'
+2025-05-22 02:12:14,343 - isca - INFO - Restart /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/restarts/res0001.tar.gz extracted to /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/INPUT
+2025-05-22 02:12:14,346 - isca - INFO - Beginning run 2
+2025-05-22 02:12:14,356 - isca - INFO - process running as 1551183
+2025-05-22 02:12:14,363 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-22 02:12:17,269 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,277 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,278 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,280 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,284 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,288 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,291 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,292 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,295 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,300 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,301 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,303 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,304 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,306 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,306 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:17,309 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-22 02:12:20,150 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-05-22 02:12:20,150 - isca - DEBUG - &MPP_IO_NML
+2025-05-22 02:12:20,150 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-05-22 02:12:20,150 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-05-22 02:12:20,150 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-05-22 02:12:20,150 - isca - DEBUG - SHUFFLE =           0,
+2025-05-22 02:12:20,150 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-05-22 02:12:20,150 - isca - DEBUG - /
+2025-05-22 02:12:20,150 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-05-22 02:12:20,153 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-05-22 02:12:20,216 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-05-22 02:12:20,229 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-05-22 02:12:20,229 - isca - DEBUG - X-AXIS =  128
+2025-05-22 02:12:20,230 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-05-22 02:33:15,912 - isca - DEBUG - Integration completed through 2000 Feb  2   0: 0: 0
+2025-05-22 02:55:32,812 - isca - DEBUG - Integration completed through 2000 Feb  3   0: 0: 0
+2025-05-22 03:16:13,676 - isca - DEBUG - Integration completed through 2000 Feb  4   0: 0: 0
+2025-05-22 03:23:07,651 - isca - DEBUG - slurmstepd: error: *** STEP 16455255.1 ON holy7c02502 CANCELLED AT 2025-05-22T03:23:07 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 16455255 ON holy7c02502 CANCELLED AT 2025-05-22T03:23:07 DUE TO TIME LIMIT ***
+2025-05-22 03:23:07,695 - isca - DEBUG - forrtl: error (78): process killed (SIGTERM)
+2025-05-22 03:23:07,695 - isca - DEBUG - 
+2025-05-22 03:23:07,695 - isca - DEBUG - Stack trace terminated abnormally.
+2025-05-22 03:23:07,695 - isca - DEBUG - srun: got SIGCONT
+2025-05-22 03:23:07,695 - isca - DEBUG - forrtl: error (78): process killed (SIGTERM)
+2025-05-22 03:23:07,695 - isca - DEBUG - 
+2025-05-22 03:23:07,695 - isca - DEBUG - Stack trace terminated abnormally.
+2025-05-22 03:23:07,695 - isca - DEBUG - forrtl: error (78): process killed (SIGTERM)
+2025-05-22 03:23:07,695 - isca - DEBUG - 
+2025-05-22 03:23:07,695 - isca - DEBUG - Stack trace terminated abnormally.
+2025-05-22 03:23:07,695 - isca - DEBUG - forrtl: error (78): process killed (SIGTERM)
+2025-05-22 03:23:07,695 - isca - DEBUG - 
+2025-05-22 03:23:07,696 - isca - DEBUG - Stack trace terminated abnormally.
+2025-05-22 03:23:07,696 - isca - DEBUG - forrtl: error (78): process killed (SIGTERM)
+2025-05-22 03:23:07,696 - isca - DEBUG - 
+2025-05-22 03:23:07,696 - isca - DEBUG - Stack trace terminated abnormally.

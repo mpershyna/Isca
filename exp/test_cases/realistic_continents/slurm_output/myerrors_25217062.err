@@ -1,0 +1,58 @@
+2025-07-18 14:16:48,988 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-07-18 14:16:49,894 - isca - INFO - SOCRATES compilation disabled.
+2025-07-18 14:16:49,974 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2480/run'
+2025-07-18 14:16:50,006 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-07-18 14:16:50,023 - isca - INFO - Running compiler
+2025-07-18 14:16:50,034 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-18 14:16:50,703 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-07-18 14:16:52,146 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-07-18 14:16:52,422 - isca - INFO - make: Nothing to be done for 'all'.
+2025-07-18 14:16:52,646 - isca - INFO - make: 'isca.x' is up to date.
+2025-07-18 14:16:52,647 - isca - INFO - Compilation complete.
+2025-07-18 14:16:52,669 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2480/run'
+2025-07-18 14:16:54,617 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2480/run/input.nml'
+2025-07-18 14:16:54,623 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2480/run/field_table'
+2025-07-18 14:16:54,636 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2480/run/diag_table'
+2025-07-18 14:16:54,701 - isca - INFO - Running without restart file
+2025-07-18 14:16:54,708 - isca - INFO - Beginning run 1
+2025-07-18 14:16:54,714 - isca - INFO - process running as 2348251
+2025-07-18 14:16:54,719 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-18 14:16:56,124 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-18 14:16:56,124 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-18 14:16:56,124 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-18 14:16:56,124 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-18 14:16:56,683 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-07-18 14:16:56,684 - isca - DEBUG - &MPP_IO_NML
+2025-07-18 14:16:56,684 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-07-18 14:16:56,685 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-07-18 14:16:56,685 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-07-18 14:16:56,685 - isca - DEBUG - SHUFFLE =           0,
+2025-07-18 14:16:56,685 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-07-18 14:16:56,685 - isca - DEBUG - /
+2025-07-18 14:16:56,686 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-07-18 14:16:56,688 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-07-18 14:16:56,712 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-07-18 14:16:56,722 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-07-18 14:16:56,722 - isca - DEBUG - X-AXIS =  128
+2025-07-18 14:16:56,722 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-07-18 14:16:56,753 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-07-18 14:16:56,771 - isca - DEBUG - Entered land_option=input
+2025-07-18 14:16:56,771 - isca - DEBUG - Entered land_option=input
+2025-07-18 14:16:56,771 - isca - DEBUG - Entered land_option=input
+2025-07-18 14:16:56,776 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-07-18 14:16:56,777 - isca - DEBUG - Entered land_option=input
+2025-07-18 14:16:56,802 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-07-18 14:16:56,803 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-07-18 14:16:56,811 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-07-18 14:16:56,812 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-07-18 14:16:56,841 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-07-18 14:16:56,842 - isca - DEBUG - Initializing src field : ozone_1990
+2025-07-18 14:17:28,183 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-07-18 14:17:58,906 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-07-18 14:18:29,680 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-07-18 14:19:00,637 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-07-18 14:19:31,350 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-07-18 14:20:02,110 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-07-18 14:20:32,916 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-07-18 14:20:52,401 - isca - DEBUG - srun: got SIGCONT
+slurmstepd: error: *** JOB 25217062 ON holy7c10505 CANCELLED AT 2025-07-18T14:20:52 ***

@@ -1,0 +1,89 @@
+2025-09-04 22:08:45,304 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-09-04 22:08:46,184 - isca - INFO - SOCRATES compilation disabled.
+2025-09-04 22:08:46,273 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_midlatitude_0gaps_light_co2420/run'
+2025-09-04 22:08:46,306 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-09-04 22:08:46,325 - isca - INFO - Running compiler
+2025-09-04 22:08:46,338 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-04 22:08:47,048 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-09-04 22:08:48,461 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-09-04 22:08:48,735 - isca - INFO - make: Nothing to be done for 'all'.
+2025-09-04 22:08:48,957 - isca - INFO - make: 'isca.x' is up to date.
+2025-09-04 22:08:48,958 - isca - INFO - Compilation complete.
+2025-09-04 22:08:48,981 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_midlatitude_0gaps_light_co2420/run'
+2025-09-04 22:08:50,905 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_midlatitude_0gaps_light_co2420/run/input.nml'
+2025-09-04 22:08:50,908 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_midlatitude_0gaps_light_co2420/run/field_table'
+2025-09-04 22:08:50,922 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_midlatitude_0gaps_light_co2420/run/diag_table'
+2025-09-04 22:08:50,964 - isca - INFO - Running without restart file
+2025-09-04 22:08:50,970 - isca - INFO - Beginning run 1
+2025-09-04 22:08:50,977 - isca - INFO - process running as 1258201
+2025-09-04 22:08:50,982 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,477 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,478 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,478 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,478 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,478 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,478 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,480 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:52,484 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-04 22:08:53,566 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-09-04 22:08:53,574 - isca - DEBUG - &MPP_IO_NML
+2025-09-04 22:08:53,574 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-09-04 22:08:53,574 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-09-04 22:08:53,574 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-09-04 22:08:53,574 - isca - DEBUG - SHUFFLE =           0,
+2025-09-04 22:08:53,574 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-09-04 22:08:53,574 - isca - DEBUG - /
+2025-09-04 22:08:53,575 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-09-04 22:08:53,576 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-09-04 22:08:53,621 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-09-04 22:08:53,633 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-09-04 22:08:53,633 - isca - DEBUG - X-AXIS =  128
+2025-09-04 22:08:53,633 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-09-04 22:08:53,667 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,670 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,671 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,676 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Frierson Quasi-Equilibrium convection scheme.
+2025-09-04 22:08:53,676 - isca - DEBUG - Entered land_option=input
+2025-09-04 22:08:53,741 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-09-04 22:08:53,741 - isca - DEBUG - Initializing src field : ozone_1990
+2025-09-04 22:09:03,839 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-09-04 22:09:13,854 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-09-04 22:09:23,845 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-09-04 22:09:33,977 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-09-04 22:09:44,064 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-09-04 22:09:54,183 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-09-04 22:10:04,147 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-09-04 22:10:14,273 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-09-04 22:10:24,186 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-09-04 22:10:34,109 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-09-04 22:10:44,020 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-09-04 22:10:53,950 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-09-04 22:11:03,902 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-09-04 22:11:13,923 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-09-04 22:11:24,300 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-09-04 22:11:34,689 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-09-04 22:11:44,646 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-09-04 22:11:54,944 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-09-04 22:11:57,658 - isca - DEBUG - srun: got SIGCONT
+slurmstepd: error: *** JOB 33573616 ON holy7c10509 CANCELLED AT 2025-09-04T22:11:57 ***

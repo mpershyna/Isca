@@ -1,0 +1,456 @@
+2025-06-24 11:33:58,154 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-06-24 11:33:59,421 - isca - INFO - SOCRATES compilation disabled.
+2025-06-24 11:33:59,530 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 11:33:59,589 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-06-24 11:33:59,623 - isca - INFO - Running compiler
+2025-06-24 11:33:59,649 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-24 11:34:01,196 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-06-24 11:34:03,561 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-06-24 11:34:04,159 - isca - INFO - make: Nothing to be done for 'all'.
+2025-06-24 11:34:04,554 - isca - INFO - make: 'isca.x' is up to date.
+2025-06-24 11:34:04,557 - isca - INFO - Compilation complete.
+2025-06-24 11:34:04,606 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 11:34:06,899 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/input.nml'
+2025-06-24 11:34:06,906 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/field_table'
+2025-06-24 11:34:06,932 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/diag_table'
+2025-06-24 11:34:07,141 - isca - INFO - Running without restart file
+2025-06-24 11:34:07,157 - isca - INFO - Beginning run 1
+2025-06-24 11:34:07,172 - isca - INFO - process running as 2043869
+2025-06-24 11:34:07,183 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-24 11:34:09,426 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:34:09,426 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:34:09,427 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:34:09,428 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:34:09,842 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-06-24 11:34:09,844 - isca - DEBUG - &MPP_IO_NML
+2025-06-24 11:34:09,844 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-06-24 11:34:09,844 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-06-24 11:34:09,844 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-06-24 11:34:09,844 - isca - DEBUG - SHUFFLE =           0,
+2025-06-24 11:34:09,844 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-06-24 11:34:09,844 - isca - DEBUG - /
+2025-06-24 11:34:09,846 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-06-24 11:34:09,849 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-06-24 11:34:09,910 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-06-24 11:34:09,928 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-06-24 11:34:09,928 - isca - DEBUG - X-AXIS =  128
+2025-06-24 11:34:09,928 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-06-24 11:34:09,983 - isca - DEBUG - Message from subroutine regularize: lambda=  1.00000000E-07  fraction_smoothed=  3.31864826E-01
+2025-06-24 11:34:09,985 - isca - DEBUG - Message from subroutine regularize: lambda=  2.00000000E-07  fraction_smoothed=  4.26415216E-01
+2025-06-24 11:34:09,988 - isca - DEBUG - Message from subroutine regularize: lambda=  5.95117126E-07  fraction_smoothed=  6.23799693E-01
+2025-06-24 11:34:09,991 - isca - DEBUG - Message from subroutine regularize: lambda=  9.47828544E-07  fraction_smoothed=  7.08535302E-01
+2025-06-24 11:34:09,994 - isca - DEBUG - Message from subroutine regularize: lambda=  1.32854975E-06  fraction_smoothed=  7.64122960E-01
+2025-06-24 11:34:09,997 - isca - DEBUG - Message from subroutine regularize: lambda=  1.57427246E-06  fraction_smoothed=  7.89542877E-01
+2025-06-24 11:34:09,999 - isca - DEBUG - Message from subroutine regularize: lambda=  1.67535668E-06  fraction_smoothed=  7.98402824E-01
+2025-06-24 11:34:10,002 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 11:34:10,004 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 11:34:10,004 - isca - DEBUG - 
+2025-06-24 11:34:10,004 - isca - DEBUG - Message from subroutine get_topography:
+2025-06-24 11:34:10,005 - isca - DEBUG - lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 11:34:10,005 - isca - DEBUG - 
+2025-06-24 11:34:10,022 - isca - DEBUG - mean surface pressure= 973.8580 mb
+2025-06-24 11:34:10,042 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:34:10,042 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:34:10,042 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:34:10,047 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-06-24 11:34:10,048 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:34:10,069 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-06-24 11:34:10,069 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-06-24 11:34:10,076 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-06-24 11:34:10,076 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-06-24 11:34:10,125 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-06-24 11:34:10,126 - isca - DEBUG - Initializing src field : ozone_1990
+2025-06-24 11:34:39,132 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-06-24 11:35:06,811 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-06-24 11:35:34,416 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-06-24 11:36:02,052 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-06-24 11:36:29,743 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-06-24 11:36:57,449 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-06-24 11:37:25,192 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-06-24 11:37:52,925 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-06-24 11:38:20,666 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-06-24 11:38:48,368 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-06-24 11:39:15,853 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-06-24 11:39:43,320 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-06-24 11:40:10,790 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-06-24 11:40:38,275 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-06-24 11:41:05,740 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-06-24 11:41:33,347 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-06-24 11:42:00,833 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-06-24 11:42:28,332 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-06-24 11:42:55,807 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-06-24 11:43:23,311 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-06-24 11:43:50,992 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-06-24 11:44:18,607 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-06-24 11:44:46,087 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-06-24 11:45:13,563 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-06-24 11:45:40,971 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-06-24 11:46:08,354 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-06-24 11:46:35,730 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-06-24 11:47:03,042 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-06-24 11:47:30,326 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-06-24 11:47:57,571 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-06-24 11:47:57,624 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     327680.
+2025-06-24 11:47:57,746 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=      163840
+2025-06-24 11:47:57,748 - isca - DEBUG - 
+2025-06-24 11:47:57,748 - isca - DEBUG - Tabulating mpp_clock statistics across      4 PEs...
+2025-06-24 11:47:57,748 - isca - DEBUG - 
+2025-06-24 11:47:57,748 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-06-24 11:47:57,749 - isca - DEBUG - Total runtime                       827.903899    827.907837    827.905622      0.001459  1.000     0     0     3
+2025-06-24 11:47:57,750 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-06-24 11:47:57,913 - isca - INFO - Run 1 complete
+2025-06-24 11:48:00,356 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-06-24 11:48:06,465 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/restarts/res0001.tar.gz
+2025-06-24 11:48:06,510 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0001/input.nml'
+2025-06-24 11:48:06,517 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0001/field_table'
+2025-06-24 11:48:06,552 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0001/diag_table'
+2025-06-24 11:48:09,917 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 11:48:09,964 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 11:48:10,810 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/input.nml'
+2025-06-24 11:48:10,818 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/field_table'
+2025-06-24 11:48:10,846 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/diag_table'
+2025-06-24 11:48:10,963 - isca - INFO - Running without restart file
+2025-06-24 11:48:10,968 - isca - INFO - Beginning run 2
+2025-06-24 11:48:10,983 - isca - INFO - process running as 2046610
+2025-06-24 11:48:10,994 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-24 11:48:13,088 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:48:13,092 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:48:13,093 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:48:13,093 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 11:48:13,504 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-06-24 11:48:13,506 - isca - DEBUG - &MPP_IO_NML
+2025-06-24 11:48:13,506 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-06-24 11:48:13,507 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-06-24 11:48:13,507 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-06-24 11:48:13,507 - isca - DEBUG - SHUFFLE =           0,
+2025-06-24 11:48:13,507 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-06-24 11:48:13,507 - isca - DEBUG - /
+2025-06-24 11:48:13,509 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-06-24 11:48:13,511 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-06-24 11:48:13,556 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-06-24 11:48:13,572 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-06-24 11:48:13,572 - isca - DEBUG - X-AXIS =  128
+2025-06-24 11:48:13,572 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-06-24 11:48:13,624 - isca - DEBUG - Message from subroutine regularize: lambda=  1.00000000E-07  fraction_smoothed=  3.31864826E-01
+2025-06-24 11:48:13,626 - isca - DEBUG - Message from subroutine regularize: lambda=  2.00000000E-07  fraction_smoothed=  4.26415216E-01
+2025-06-24 11:48:13,628 - isca - DEBUG - Message from subroutine regularize: lambda=  5.95117126E-07  fraction_smoothed=  6.23799693E-01
+2025-06-24 11:48:13,631 - isca - DEBUG - Message from subroutine regularize: lambda=  9.47828544E-07  fraction_smoothed=  7.08535302E-01
+2025-06-24 11:48:13,635 - isca - DEBUG - Message from subroutine regularize: lambda=  1.32854975E-06  fraction_smoothed=  7.64122960E-01
+2025-06-24 11:48:13,637 - isca - DEBUG - Message from subroutine regularize: lambda=  1.57427246E-06  fraction_smoothed=  7.89542877E-01
+2025-06-24 11:48:13,640 - isca - DEBUG - Message from subroutine regularize: lambda=  1.67535668E-06  fraction_smoothed=  7.98402824E-01
+2025-06-24 11:48:13,643 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 11:48:13,645 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 11:48:13,645 - isca - DEBUG - 
+2025-06-24 11:48:13,645 - isca - DEBUG - Message from subroutine get_topography:
+2025-06-24 11:48:13,645 - isca - DEBUG - lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 11:48:13,645 - isca - DEBUG - 
+2025-06-24 11:48:13,663 - isca - DEBUG - mean surface pressure= 973.8580 mb
+2025-06-24 11:48:13,682 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:48:13,682 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:48:13,682 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:48:13,705 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-06-24 11:48:13,706 - isca - DEBUG - Entered land_option=input
+2025-06-24 11:48:13,730 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-06-24 11:48:13,730 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-06-24 11:48:13,741 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-06-24 11:48:13,741 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-06-24 11:48:13,788 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-06-24 11:48:13,789 - isca - DEBUG - Initializing src field : ozone_1990
+2025-06-24 11:48:42,093 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-06-24 11:49:08,972 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-06-24 11:49:35,792 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-06-24 11:50:02,617 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-06-24 11:50:29,468 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-06-24 11:50:56,341 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-06-24 11:51:23,218 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-06-24 11:51:50,123 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-06-24 11:52:17,040 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-06-24 11:52:43,953 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-06-24 11:53:10,854 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-06-24 11:53:37,852 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-06-24 11:54:05,008 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-06-24 11:54:32,257 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-06-24 11:54:59,246 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-06-24 11:55:26,229 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-06-24 11:55:53,268 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-06-24 11:56:20,262 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-06-24 11:56:47,232 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-06-24 11:57:14,186 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-06-24 11:57:41,136 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-06-24 11:58:08,063 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-06-24 11:58:35,014 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-06-24 11:59:01,923 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-06-24 11:59:28,825 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-06-24 11:59:55,674 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-06-24 12:00:22,503 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-06-24 12:00:49,300 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-06-24 12:01:16,066 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-06-24 12:01:42,802 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-06-24 12:01:42,870 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     327680.
+2025-06-24 12:01:43,018 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=      163840
+2025-06-24 12:01:43,019 - isca - DEBUG - 
+2025-06-24 12:01:43,020 - isca - DEBUG - Tabulating mpp_clock statistics across      4 PEs...
+2025-06-24 12:01:43,020 - isca - DEBUG - 
+2025-06-24 12:01:43,020 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-06-24 12:01:43,022 - isca - DEBUG - Total runtime                       809.513860    809.517370    809.515894      0.001359  1.000     0     0     3
+2025-06-24 12:01:43,022 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-06-24 12:01:43,138 - isca - INFO - Run 2 complete
+2025-06-24 12:01:45,481 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-06-24 12:01:51,464 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/restarts/res0002.tar.gz
+2025-06-24 12:01:51,506 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0002/input.nml'
+2025-06-24 12:01:51,513 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0002/field_table'
+2025-06-24 12:01:51,546 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0002/diag_table'
+2025-06-24 12:01:54,923 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 12:01:54,969 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 12:01:55,848 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/input.nml'
+2025-06-24 12:01:55,856 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/field_table'
+2025-06-24 12:01:55,883 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/diag_table'
+2025-06-24 12:01:56,006 - isca - INFO - Running without restart file
+2025-06-24 12:01:56,011 - isca - INFO - Beginning run 3
+2025-06-24 12:01:56,026 - isca - INFO - process running as 2048928
+2025-06-24 12:01:56,038 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-24 12:01:58,102 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:01:58,102 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:01:58,102 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:01:58,103 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:01:58,520 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-06-24 12:01:58,522 - isca - DEBUG - &MPP_IO_NML
+2025-06-24 12:01:58,522 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-06-24 12:01:58,522 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-06-24 12:01:58,522 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-06-24 12:01:58,522 - isca - DEBUG - SHUFFLE =           0,
+2025-06-24 12:01:58,522 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-06-24 12:01:58,522 - isca - DEBUG - /
+2025-06-24 12:01:58,525 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-06-24 12:01:58,527 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-06-24 12:01:58,580 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-06-24 12:01:58,596 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-06-24 12:01:58,596 - isca - DEBUG - X-AXIS =  128
+2025-06-24 12:01:58,596 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-06-24 12:01:58,650 - isca - DEBUG - Message from subroutine regularize: lambda=  1.00000000E-07  fraction_smoothed=  3.31864826E-01
+2025-06-24 12:01:58,652 - isca - DEBUG - Message from subroutine regularize: lambda=  2.00000000E-07  fraction_smoothed=  4.26415216E-01
+2025-06-24 12:01:58,654 - isca - DEBUG - Message from subroutine regularize: lambda=  5.95117126E-07  fraction_smoothed=  6.23799693E-01
+2025-06-24 12:01:58,658 - isca - DEBUG - Message from subroutine regularize: lambda=  9.47828544E-07  fraction_smoothed=  7.08535302E-01
+2025-06-24 12:01:58,661 - isca - DEBUG - Message from subroutine regularize: lambda=  1.32854975E-06  fraction_smoothed=  7.64122960E-01
+2025-06-24 12:01:58,663 - isca - DEBUG - Message from subroutine regularize: lambda=  1.57427246E-06  fraction_smoothed=  7.89542877E-01
+2025-06-24 12:01:58,666 - isca - DEBUG - Message from subroutine regularize: lambda=  1.67535668E-06  fraction_smoothed=  7.98402824E-01
+2025-06-24 12:01:58,669 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:01:58,671 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:01:58,671 - isca - DEBUG - 
+2025-06-24 12:01:58,671 - isca - DEBUG - Message from subroutine get_topography:
+2025-06-24 12:01:58,672 - isca - DEBUG - lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:01:58,672 - isca - DEBUG - 
+2025-06-24 12:01:58,690 - isca - DEBUG - mean surface pressure= 973.8580 mb
+2025-06-24 12:01:58,711 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:01:58,711 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:01:58,711 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:01:58,717 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-06-24 12:01:58,719 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:01:58,743 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-06-24 12:01:58,744 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-06-24 12:01:58,755 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-06-24 12:01:58,756 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-06-24 12:01:58,813 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-06-24 12:01:58,815 - isca - DEBUG - Initializing src field : ozone_1990
+2025-06-24 12:02:26,961 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-06-24 12:02:53,817 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-06-24 12:03:20,620 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-06-24 12:03:47,454 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-06-24 12:04:14,306 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-06-24 12:04:41,173 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-06-24 12:05:08,043 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-06-24 12:05:34,946 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-06-24 12:06:01,851 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-06-24 12:06:28,784 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-06-24 12:06:55,684 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-06-24 12:07:22,596 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-06-24 12:07:49,507 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-06-24 12:08:16,440 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-06-24 12:08:43,358 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-06-24 12:09:10,326 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-06-24 12:09:37,276 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-06-24 12:10:04,225 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-06-24 12:10:31,177 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-06-24 12:10:58,115 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-06-24 12:11:25,050 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-06-24 12:11:51,966 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-06-24 12:12:18,901 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-06-24 12:12:45,788 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-06-24 12:13:12,681 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-06-24 12:13:39,524 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-06-24 12:14:06,352 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-06-24 12:14:33,160 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-06-24 12:14:59,919 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-06-24 12:15:26,659 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-06-24 12:15:26,717 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     327680.
+2025-06-24 12:15:26,843 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=      163840
+2025-06-24 12:15:26,847 - isca - DEBUG - 
+2025-06-24 12:15:26,847 - isca - DEBUG - Tabulating mpp_clock statistics across      4 PEs...
+2025-06-24 12:15:26,847 - isca - DEBUG - 
+2025-06-24 12:15:26,848 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-06-24 12:15:26,850 - isca - DEBUG - Total runtime                       808.323266    808.325874    808.324335      0.001037  1.000     0     0     3
+2025-06-24 12:15:26,851 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-06-24 12:15:26,965 - isca - INFO - Run 3 complete
+2025-06-24 12:15:29,582 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-06-24 12:15:35,574 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/restarts/res0003.tar.gz
+2025-06-24 12:15:35,622 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0003/input.nml'
+2025-06-24 12:15:35,631 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0003/field_table'
+2025-06-24 12:15:35,667 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0003/diag_table'
+2025-06-24 12:15:39,108 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 12:15:39,153 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 12:15:40,008 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/input.nml'
+2025-06-24 12:15:40,014 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/field_table'
+2025-06-24 12:15:40,042 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/diag_table'
+2025-06-24 12:15:40,166 - isca - INFO - Running without restart file
+2025-06-24 12:15:40,172 - isca - INFO - Beginning run 4
+2025-06-24 12:15:40,187 - isca - INFO - process running as 2051599
+2025-06-24 12:15:40,197 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-24 12:15:42,388 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:15:42,391 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:15:42,391 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:15:42,392 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:15:42,793 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-06-24 12:15:42,794 - isca - DEBUG - &MPP_IO_NML
+2025-06-24 12:15:42,794 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-06-24 12:15:42,795 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-06-24 12:15:42,795 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-06-24 12:15:42,795 - isca - DEBUG - SHUFFLE =           0,
+2025-06-24 12:15:42,795 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-06-24 12:15:42,795 - isca - DEBUG - /
+2025-06-24 12:15:42,796 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-06-24 12:15:42,799 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-06-24 12:15:42,838 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-06-24 12:15:42,851 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-06-24 12:15:42,851 - isca - DEBUG - X-AXIS =  128
+2025-06-24 12:15:42,851 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-06-24 12:15:42,904 - isca - DEBUG - Message from subroutine regularize: lambda=  1.00000000E-07  fraction_smoothed=  3.31864826E-01
+2025-06-24 12:15:42,906 - isca - DEBUG - Message from subroutine regularize: lambda=  2.00000000E-07  fraction_smoothed=  4.26415216E-01
+2025-06-24 12:15:42,909 - isca - DEBUG - Message from subroutine regularize: lambda=  5.95117126E-07  fraction_smoothed=  6.23799693E-01
+2025-06-24 12:15:42,912 - isca - DEBUG - Message from subroutine regularize: lambda=  9.47828544E-07  fraction_smoothed=  7.08535302E-01
+2025-06-24 12:15:42,915 - isca - DEBUG - Message from subroutine regularize: lambda=  1.32854975E-06  fraction_smoothed=  7.64122960E-01
+2025-06-24 12:15:42,918 - isca - DEBUG - Message from subroutine regularize: lambda=  1.57427246E-06  fraction_smoothed=  7.89542877E-01
+2025-06-24 12:15:42,920 - isca - DEBUG - Message from subroutine regularize: lambda=  1.67535668E-06  fraction_smoothed=  7.98402824E-01
+2025-06-24 12:15:42,923 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:15:42,925 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:15:42,925 - isca - DEBUG - 
+2025-06-24 12:15:42,925 - isca - DEBUG - Message from subroutine get_topography:
+2025-06-24 12:15:42,925 - isca - DEBUG - lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:15:42,925 - isca - DEBUG - 
+2025-06-24 12:15:42,942 - isca - DEBUG - mean surface pressure= 973.8580 mb
+2025-06-24 12:15:42,961 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:15:42,962 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:15:42,962 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:15:42,968 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-06-24 12:15:42,970 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:15:42,992 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-06-24 12:15:42,992 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-06-24 12:15:43,003 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-06-24 12:15:43,003 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-06-24 12:15:43,050 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-06-24 12:15:43,052 - isca - DEBUG - Initializing src field : ozone_1990
+2025-06-24 12:16:11,410 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-06-24 12:16:38,402 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-06-24 12:17:05,345 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-06-24 12:17:32,299 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-06-24 12:17:59,274 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-06-24 12:18:26,334 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-06-24 12:18:53,376 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-06-24 12:19:20,423 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-06-24 12:19:47,465 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-06-24 12:20:14,487 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-06-24 12:20:41,516 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-06-24 12:21:08,560 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-06-24 12:21:35,593 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-06-24 12:22:02,644 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-06-24 12:22:29,682 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-06-24 12:22:56,768 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-06-24 12:23:23,826 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-06-24 12:23:50,887 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-06-24 12:24:17,931 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-06-24 12:24:44,963 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-06-24 12:25:12,002 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-06-24 12:25:39,009 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-06-24 12:26:06,044 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-06-24 12:26:33,045 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-06-24 12:27:00,020 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-06-24 12:27:26,950 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-06-24 12:27:53,868 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-06-24 12:28:20,746 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-06-24 12:28:47,598 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-06-24 12:29:14,423 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-06-24 12:29:14,466 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     327680.
+2025-06-24 12:29:14,577 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=      163840
+2025-06-24 12:29:14,578 - isca - DEBUG - 
+2025-06-24 12:29:14,579 - isca - DEBUG - Tabulating mpp_clock statistics across      4 PEs...
+2025-06-24 12:29:14,579 - isca - DEBUG - 
+2025-06-24 12:29:14,579 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-06-24 12:29:14,579 - isca - DEBUG - Total runtime                       811.784425    811.787506    811.786169      0.001130  1.000     0     0     3
+2025-06-24 12:29:14,580 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-06-24 12:29:14,730 - isca - INFO - Run 4 complete
+2025-06-24 12:29:17,163 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-06-24 12:29:23,092 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/restarts/res0004.tar.gz
+2025-06-24 12:29:23,133 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0004/input.nml'
+2025-06-24 12:29:23,140 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0004/field_table'
+2025-06-24 12:29:23,175 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/realistic_continents_qflux_modified_altitude/run0004/diag_table'
+2025-06-24 12:29:26,929 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 12:29:26,978 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run'
+2025-06-24 12:29:27,843 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/input.nml'
+2025-06-24 12:29:27,849 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/field_table'
+2025-06-24 12:29:27,878 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_altitude/run/diag_table'
+2025-06-24 12:29:28,010 - isca - INFO - Running without restart file
+2025-06-24 12:29:28,016 - isca - INFO - Beginning run 5
+2025-06-24 12:29:28,030 - isca - INFO - process running as 2054728
+2025-06-24 12:29:28,042 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-24 12:29:30,321 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:29:30,327 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:29:30,328 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:29:30,328 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-06-24 12:29:30,759 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-06-24 12:29:30,762 - isca - DEBUG - &MPP_IO_NML
+2025-06-24 12:29:30,762 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-06-24 12:29:30,762 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-06-24 12:29:30,762 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-06-24 12:29:30,762 - isca - DEBUG - SHUFFLE =           0,
+2025-06-24 12:29:30,762 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-06-24 12:29:30,762 - isca - DEBUG - /
+2025-06-24 12:29:30,764 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-06-24 12:29:30,766 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-06-24 12:29:30,809 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-06-24 12:29:30,826 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-06-24 12:29:30,826 - isca - DEBUG - X-AXIS =  128
+2025-06-24 12:29:30,826 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-06-24 12:29:30,882 - isca - DEBUG - Message from subroutine regularize: lambda=  1.00000000E-07  fraction_smoothed=  3.31864826E-01
+2025-06-24 12:29:30,885 - isca - DEBUG - Message from subroutine regularize: lambda=  2.00000000E-07  fraction_smoothed=  4.26415216E-01
+2025-06-24 12:29:30,887 - isca - DEBUG - Message from subroutine regularize: lambda=  5.95117126E-07  fraction_smoothed=  6.23799693E-01
+2025-06-24 12:29:30,891 - isca - DEBUG - Message from subroutine regularize: lambda=  9.47828544E-07  fraction_smoothed=  7.08535302E-01
+2025-06-24 12:29:30,897 - isca - DEBUG - Message from subroutine regularize: lambda=  1.32854975E-06  fraction_smoothed=  7.64122960E-01
+2025-06-24 12:29:30,903 - isca - DEBUG - Message from subroutine regularize: lambda=  1.57427246E-06  fraction_smoothed=  7.89542877E-01
+2025-06-24 12:29:30,907 - isca - DEBUG - Message from subroutine regularize: lambda=  1.67535668E-06  fraction_smoothed=  7.98402824E-01
+2025-06-24 12:29:30,911 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:29:30,915 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:29:30,915 - isca - DEBUG - 
+2025-06-24 12:29:30,915 - isca - DEBUG - Message from subroutine get_topography:
+2025-06-24 12:29:30,915 - isca - DEBUG - lambda=  1.69357906E-06  fraction_smoothed=  7.99917705E-01
+2025-06-24 12:29:30,915 - isca - DEBUG - 
+2025-06-24 12:29:30,948 - isca - DEBUG - mean surface pressure= 973.8580 mb
+2025-06-24 12:29:30,969 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:29:30,969 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:29:30,969 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:29:30,981 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-06-24 12:29:30,982 - isca - DEBUG - Entered land_option=input
+2025-06-24 12:29:31,009 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-06-24 12:29:31,009 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-06-24 12:29:31,022 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-06-24 12:29:31,023 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-06-24 12:29:31,076 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-06-24 12:29:31,077 - isca - DEBUG - Initializing src field : ozone_1990
+2025-06-24 12:29:59,885 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-06-24 12:30:27,313 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-06-24 12:30:54,697 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-06-24 12:31:22,086 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-06-24 12:31:49,509 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-06-24 12:32:16,957 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-06-24 12:32:44,422 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-06-24 12:33:11,903 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-06-24 12:33:37,372 - isca - DEBUG - srun: got SIGCONT
+slurmstepd: error: *** JOB 20991258 ON holy8a25103 CANCELLED AT 2025-06-24T12:33:37 ***

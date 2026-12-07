@@ -1,0 +1,56 @@
+2025-07-28 14:36:27,286 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-07-28 14:36:29,360 - isca - INFO - SOCRATES compilation disabled.
+2025-07-28 14:36:29,461 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run'
+2025-07-28 14:36:29,528 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-07-28 14:36:29,559 - isca - INFO - Running compiler
+2025-07-28 14:36:29,589 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-28 14:36:30,532 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-07-28 14:36:32,611 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-07-28 14:36:32,912 - isca - INFO - make: Nothing to be done for 'all'.
+2025-07-28 14:36:33,191 - isca - INFO - make: 'isca.x' is up to date.
+2025-07-28 14:36:33,192 - isca - INFO - Compilation complete.
+2025-07-28 14:36:33,232 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run'
+2025-07-28 14:36:33,236 - isca - WARNING - Data for run 1 already exists but overwrite_data is False. Stopping.
+2025-07-28 14:36:33,281 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run'
+2025-07-28 14:36:33,282 - isca - WARNING - Data for run 2 already exists but overwrite_data is False. Stopping.
+2025-07-28 14:36:33,324 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run'
+2025-07-28 14:36:35,824 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run/input.nml'
+2025-07-28 14:36:35,836 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run/field_table'
+2025-07-28 14:36:35,865 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth0_co2360/run/diag_table'
+2025-07-28 14:36:36,026 - isca - INFO - Running without restart file
+2025-07-28 14:36:36,047 - isca - INFO - Beginning run 3
+2025-07-28 14:36:36,059 - isca - INFO - process running as 467023
+2025-07-28 14:36:36,069 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-28 14:36:37,697 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-28 14:36:37,698 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-28 14:36:37,699 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-28 14:36:37,700 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-28 14:36:38,088 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-07-28 14:36:38,101 - isca - DEBUG - &MPP_IO_NML
+2025-07-28 14:36:38,102 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-07-28 14:36:38,102 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-07-28 14:36:38,102 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-07-28 14:36:38,102 - isca - DEBUG - SHUFFLE =           0,
+2025-07-28 14:36:38,102 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-07-28 14:36:38,102 - isca - DEBUG - /
+2025-07-28 14:36:38,109 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-07-28 14:36:38,115 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-07-28 14:36:38,199 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-07-28 14:36:38,246 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-07-28 14:36:38,246 - isca - DEBUG - X-AXIS =  128
+2025-07-28 14:36:38,246 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-07-28 14:36:38,333 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-07-28 14:36:38,350 - isca - DEBUG - Entered land_option=input
+2025-07-28 14:36:38,350 - isca - DEBUG - Entered land_option=input
+2025-07-28 14:36:38,351 - isca - DEBUG - Entered land_option=input
+2025-07-28 14:36:38,366 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-07-28 14:36:38,367 - isca - DEBUG - Entered land_option=input
+2025-07-28 14:36:38,400 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-07-28 14:36:38,400 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-07-28 14:36:38,409 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-07-28 14:36:38,409 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-07-28 14:36:38,445 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-07-28 14:36:38,445 - isca - DEBUG - Initializing src field : ozone_1990
+2025-07-28 14:37:08,292 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-07-28 14:37:36,710 - isca - DEBUG - srun: got SIGCONT
+slurmstepd: error: *** JOB 27114859 ON holy7c12212 CANCELLED AT 2025-07-28T14:37:36 ***

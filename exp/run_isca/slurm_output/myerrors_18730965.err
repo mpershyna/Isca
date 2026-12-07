@@ -1,0 +1,52 @@
+2025-06-10 18:54:01,314 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-06-10 18:54:04,343 - isca - INFO - SOCRATES compilation disabled.
+2025-06-10 18:54:04,406 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-06-10 18:54:04,439 - isca - INFO - Running compiler
+2025-06-10 18:54:04,471 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-10 18:54:05,988 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-06-10 18:54:23,787 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-06-10 18:54:24,777 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/driver/solo/idealized_moist_phys.F90
+2025-06-10 18:54:24,855 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-06-10 18:54:24,856 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-06-10 18:54:37,789 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_spectral/driver/solo/atmosphere.F90
+2025-06-10 18:54:37,833 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-06-10 18:54:37,833 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-06-10 18:54:38,934 - isca - INFO - mpiifort -Duse_libMPI -Duse_netCDF -Duse_LARGEFILE -DINTERNAL_FILE_NML -DOVERLOAD_C8 -DSOC_NO_COMPILE -I/usr/local/include  -I/usr/local/include -fpp -stack_temps -safe_cray_ptr -ftz -assume byterecl -shared-intel -i4 -r8 -g -O2 -diag-disable 6843 -mcmodel large  -c	/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/code/src/atmos_solo/atmos_model.F90
+2025-06-10 18:54:38,969 - isca - WARNING - ifort: command line warning #10434: option '-stack_temps' use with underscore is deprecated; use '-stack-temps' instead
+2025-06-10 18:54:38,971 - isca - WARNING - ifort: command line warning #10434: option '-safe_cray_ptr' use with underscore is deprecated; use '-safe-cray-ptr' instead
+2025-06-10 18:54:39,177 - isca - INFO - mpiifort `nc-config --libs` rrlw_tbl.o spectral_init_cond.o spectral_initialize_fields.o rrtmg_lw_cldprmc.o rrlw_kg01.o interpolator.o sat_vapor_pres_k.o rrsw_kg29.o spherical.o spectral_dynamics.o rrlw_kg16.o qe_moist_convection.o rrlw_kg05.o rrtmg_lw_rtrnmr.o gradient_c2l.o shallow_conv.o rrlw_kg02.o surface_flux.o gaussian_topog.o rrsw_ref.o grid_fourier.o rrtmg_lw_k_g.o horiz_interp_bilinear.o mpp_memutils.o rrsw_tbl.o horiz_interp_type.o hs_forcing.o axis_utils.o horiz_interp_bicubic.o interp.o idealized_moist_phys.o rrlw_kg14.o lcl.o rrlw_kg06.o marine_strat_cloud.o rrsw_ncpar.o rrlw_kg08.o mpp_io.o rrtmg_lw_rtrn.o rrtmg_sw_vrtqdr.o rrtmg_sw_rad.nomcica.o implicit.o mpp_pset.o grid.o water_borrowing.o cloud_cover_diags.o test_mpp_io.o mpp_parameter.o rrtmg_sw_taumol.o polvani_2004.o rrsw_kg23.o topography.o mcica_subcol_gen_lw.o rrlw_con.o rrtmg_lw_taumol.o threadloc.o leapfrog.o matrix_invert.o rrsw_kg22.o fft.o cg_drag.o fft99.o polvani_2007.o rrsw_cld.o topog_regularization.o test_fms_io.o mosaic.o tracer_manager.o horiz_interp_conserve.o parkind.o parrrtm.o diag_axis.o rrsw_kg24.o field_manager.o rrlw_kg10.o rrlw_kg04.o memuse.o topo_drag.o rrtmg_sw_k_g.o astronomy.o create_xgrid.o test_mpp.o rrlw_wvn.o fms.o rrsw_con.o mpp_data.o press_and_geopot.o rrsw_kg21.o time_interp.o fms_io.o rrtmg_sw_setcoef.o vert_turb_driver.o rrtmg_sw_spcvmc.o mcica_random_numbers.o spec_mpp.o rrsw_kg20.o mg_drag.o rrsw_vsn.o affinity.o rrsw_kg17.o diag_util.o jablonowski_2006.o time_interp_external.o rrtmg_lw_rad.nomcica.o monin_obukhov_kernel.o monin_obukhov.o platform.o mpp_domains.o diag_manager.o vert_coordinate.o mixed_layer.o rrlw_kg15.o ic_from_external_file.o MersenneTwister.o diffusivity.o strat_cloud.o rrlw_kg03.o cloud_simple.o dry_convection.o every_step_diagnostics.o atmosphere.o rrlw_ncpar.o tracer_type.o two_stream_gray_rad.o rrlw_kg12.o lscale_cond.o rrsw_kg25.o my25_turb.o read_mosaic.o get_cal_time.o time_manager.o gauss_and_legendre.o sat_vapor_pres.o mosaic_util.o memutils.o diag_table.o betts_miller.o rrtmg_sw_cldprop.o rrsw_kg16.o rayleigh_bottom_drag.o damping_driver.o rrtmg_lw_init.o rrtmg_lw_setcoef.o rad_utilities.o gradient.o vert_advection.o rrlw_kg13.o nsclock.o atmos_model.o rrlw_kg11.o test_mpp_domains.o rrtmg_sw_reftra.o rrtmg_sw_spcvrt.o rrsw_aer.o rrsw_kg19.o rrtmg_lw_rtrnmc.o constants.o ras.o rrtmg_sw_init.o mpp_utilities.o rrlw_cld.o test_mpp_pset.o tridiagonal.o fv_advection.o rrsw_kg18.o mpp.o rrlw_kg09.o rrtm_radiation.o random_numbers.o spherical_fourier.o diag_grid.o diag_output.o transforms.o cloud_spookie.o global_integral.o rrlw_ref.o rrlw_vsn.o rrsw_kg26.o fm_util.o rrlw_kg07.o mcica_subcol_gen_sw.o horiz_interp.o diag_data.o horiz_interp_spherical.o rrtmg_lw_cldprop.o entrain.o rrsw_wvn.o vert_diff.o edt.o rrtmg_sw_cldprmc.o rrsw_kg28.o spectral_damping.o rrsw_kg27.o large_scale_cloud.o stable_bl_turb.o parrrsw.o qflux.o -o isca.x  -lnetcdff -lnetcdf -lmpi -shared-intel
+2025-06-10 18:54:45,143 - isca - INFO - make: 'isca.x' is up to date.
+2025-06-10 18:54:45,145 - isca - INFO - Compilation complete.
+2025-06-10 18:54:45,158 - isca - DEBUG - Making directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6'
+2025-06-10 18:54:45,206 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-06-10 18:54:45,242 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run'
+2025-06-10 18:54:48,675 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/input.nml'
+2025-06-10 18:54:48,682 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/field_table'
+2025-06-10 18:54:48,719 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/diag_table'
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/run_isca/./isca", line 51, in <module>
+    exp.run(1, use_restart=False, num_cores=args.num_cores)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 233, in run
+    sh.cp([filename, P(indir, os.path.split(filename)[1])])
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1511, in __call__
+    rc = self.__class__.RunningCommandCls(cmd, call_args, stdin, stdout, stderr)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 734, in __init__
+    self.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/cp input/.ipynb_checkpoints /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/INPUT/.ipynb_checkpoints
+
+  STDOUT:
+
+
+  STDERR:
+/usr/bin/cp: -r not specified; omitting directory 'input/.ipynb_checkpoints'
+

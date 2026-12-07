@@ -1,0 +1,66 @@
+2025-05-23 11:57:05,675 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-05-23 11:57:08,359 - isca - INFO - RRTM compilation disabled.
+2025-05-23 11:57:08,359 - isca - INFO - SOCRATES compilation disabled.
+2025-05-23 11:57:08,426 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/held_suarez/path_names'
+2025-05-23 11:57:08,463 - isca - INFO - Running compiler
+2025-05-23 11:57:08,505 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-23 11:57:10,414 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/held_suarez/path_names
+2025-05-23 11:57:27,484 - isca - INFO - ................................................................................................................................ Makefile is ready.
+2025-05-23 11:57:28,524 - isca - INFO - make: Nothing to be done for 'all'.
+2025-05-23 11:57:28,847 - isca - INFO - make: 'held_suarez.x' is up to date.
+2025-05-23 11:57:28,850 - isca - INFO - Compilation complete.
+2025-05-23 11:57:28,947 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run'
+2025-05-23 11:57:28,952 - isca - WARNING - Data for run 1 already exists but overwrite_data is False. Stopping.
+2025-05-23 11:57:28,998 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run'
+2025-05-23 11:57:32,793 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/input.nml'
+2025-05-23 11:57:32,799 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/field_table'
+2025-05-23 11:57:32,870 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/diag_table'
+2025-05-23 11:57:32,877 - isca - INFO - Using restart file '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/restarts/res0001.tar.gz'
+2025-05-23 11:57:33,278 - isca - INFO - Restart /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/held_suarez_default/restarts/res0001.tar.gz extracted to /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/held_suarez_default/run/INPUT
+2025-05-23 11:57:33,294 - isca - INFO - Beginning run 2
+2025-05-23 11:57:33,307 - isca - INFO - process running as 3905256
+2025-05-23 11:57:33,319 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-23 11:57:38,409 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,409 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,409 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,409 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,410 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,411 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:38,411 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-23 11:57:39,272 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-05-23 11:57:39,274 - isca - DEBUG - &MPP_IO_NML
+2025-05-23 11:57:39,274 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-05-23 11:57:39,274 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-05-23 11:57:39,274 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-05-23 11:57:39,275 - isca - DEBUG - SHUFFLE =           0,
+2025-05-23 11:57:39,275 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-05-23 11:57:39,275 - isca - DEBUG - /
+2025-05-23 11:57:39,278 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-05-23 11:57:39,279 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-05-23 11:57:39,307 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-05-23 11:57:39,315 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-05-23 11:57:39,315 - isca - DEBUG - X-AXIS =  128
+2025-05-23 11:57:39,315 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-05-23 11:57:40,882 - isca - DEBUG - Integration completed through 2000 Feb  2   0: 0: 0
+2025-05-23 11:57:42,068 - isca - DEBUG - Integration completed through 2000 Feb  3   0: 0: 0
+2025-05-23 11:57:43,263 - isca - DEBUG - Integration completed through 2000 Feb  4   0: 0: 0
+2025-05-23 11:57:44,463 - isca - DEBUG - Integration completed through 2000 Feb  5   0: 0: 0
+2025-05-23 11:57:45,530 - isca - DEBUG - Integration completed through 2000 Feb  6   0: 0: 0
+2025-05-23 11:57:46,567 - isca - DEBUG - Integration completed through 2000 Feb  7   0: 0: 0
+2025-05-23 11:57:47,625 - isca - DEBUG - Integration completed through 2000 Feb  8   0: 0: 0
+2025-05-23 11:57:48,680 - isca - DEBUG - Integration completed through 2000 Feb  9   0: 0: 0
+2025-05-23 11:57:49,746 - isca - DEBUG - Integration completed through 2000 Feb 10   0: 0: 0
+2025-05-23 11:57:50,779 - isca - DEBUG - Integration completed through 2000 Feb 11   0: 0: 0
+2025-05-23 11:57:51,852 - isca - DEBUG - Integration completed through 2000 Feb 12   0: 0: 0
+2025-05-23 11:57:52,934 - isca - DEBUG - Integration completed through 2000 Feb 13   0: 0: 0
+2025-05-23 11:57:53,220 - isca - DEBUG - srun: got SIGCONT
+slurmstepd: error: *** JOB 16796638 ON holy2c112501 CANCELLED AT 2025-05-23T11:57:53 ***

@@ -1,0 +1,136 @@
+2025-07-22 12:39:02,221 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-07-22 12:39:03,342 - isca - INFO - SOCRATES compilation disabled.
+2025-07-22 12:39:03,432 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run'
+2025-07-22 12:39:03,482 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-07-22 12:39:03,505 - isca - INFO - Running compiler
+2025-07-22 12:39:03,525 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-22 12:39:04,439 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-07-22 12:39:06,297 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-07-22 12:39:06,716 - isca - INFO - make: Nothing to be done for 'all'.
+2025-07-22 12:39:07,007 - isca - INFO - make: 'isca.x' is up to date.
+2025-07-22 12:39:07,009 - isca - INFO - Compilation complete.
+2025-07-22 12:39:07,047 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run'
+2025-07-22 12:39:09,299 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run/input.nml'
+2025-07-22 12:39:09,306 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run/field_table'
+2025-07-22 12:39:09,331 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run/diag_table'
+2025-07-22 12:39:09,442 - isca - INFO - Running without restart file
+2025-07-22 12:39:09,455 - isca - INFO - Beginning run 1
+2025-07-22 12:39:09,466 - isca - INFO - process running as 2870711
+2025-07-22 12:39:09,477 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-22 12:39:11,354 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-22 12:39:11,354 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-22 12:39:11,355 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-22 12:39:11,359 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-07-22 12:39:11,653 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-07-22 12:39:11,654 - isca - DEBUG - &MPP_IO_NML
+2025-07-22 12:39:11,654 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-07-22 12:39:11,654 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-07-22 12:39:11,654 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-07-22 12:39:11,654 - isca - DEBUG - SHUFFLE =           0,
+2025-07-22 12:39:11,654 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-07-22 12:39:11,654 - isca - DEBUG - /
+2025-07-22 12:39:11,656 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-07-22 12:39:11,658 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-07-22 12:39:11,680 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-07-22 12:39:11,688 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-07-22 12:39:11,688 - isca - DEBUG - X-AXIS =  128
+2025-07-22 12:39:11,688 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-07-22 12:39:11,721 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-07-22 12:39:11,739 - isca - DEBUG - Entered land_option=input
+2025-07-22 12:39:11,739 - isca - DEBUG - Entered land_option=input
+2025-07-22 12:39:11,739 - isca - DEBUG - Entered land_option=input
+2025-07-22 12:39:11,743 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-07-22 12:39:11,744 - isca - DEBUG - Entered land_option=input
+2025-07-22 12:39:11,770 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-07-22 12:39:11,771 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-07-22 12:39:11,777 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-07-22 12:39:11,777 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-07-22 12:39:11,808 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-07-22 12:39:11,809 - isca - DEBUG - Initializing src field : ozone_1990
+2025-07-22 12:39:41,756 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-07-22 12:40:11,236 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-07-22 12:40:40,580 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-07-22 12:41:09,965 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-07-22 12:41:39,381 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-07-22 12:42:08,837 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-07-22 12:42:38,309 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-07-22 12:43:07,810 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-07-22 12:43:37,320 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-07-22 12:44:06,832 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-07-22 12:44:36,352 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-07-22 12:45:05,894 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-07-22 12:45:35,451 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-07-22 12:46:05,025 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-07-22 12:46:34,554 - isca - DEBUG - 
+2025-07-22 12:46:34,554 - isca - DEBUG - FATAL from PE    1: NETCDF ERROR: Stale file handle File=INPUT/siconc_clim_amip.nc Field=siconc_clim_amip
+2025-07-22 12:46:34,554 - isca - DEBUG - 
+2025-07-22 12:46:34,554 - isca - DEBUG - 
+2025-07-22 12:46:34,554 - isca - DEBUG - FATAL from PE    0: NETCDF ERROR: Stale file handle File=INPUT/siconc_clim_amip.nc Field=siconc_clim_amip
+2025-07-22 12:46:34,554 - isca - DEBUG - 
+2025-07-22 12:46:34,554 - isca - DEBUG - 
+2025-07-22 12:46:34,554 - isca - DEBUG - FATAL from PE    0: NETCDF ERROR: Stale file handle File=INPUT/siconc_clim_amip.nc Field=siconc_clim_amip
+2025-07-22 12:46:34,555 - isca - DEBUG - 
+2025-07-22 12:46:34,555 - isca - DEBUG - 
+2025-07-22 12:46:34,555 - isca - DEBUG - FATAL from PE    3: NETCDF ERROR: Stale file handle File=INPUT/siconc_clim_amip.nc Field=siconc_clim_amip
+2025-07-22 12:46:34,555 - isca - DEBUG - 
+2025-07-22 12:46:34,555 - isca - DEBUG - 
+2025-07-22 12:46:34,555 - isca - DEBUG - FATAL from PE    2: NETCDF ERROR: Stale file handle File=INPUT/siconc_clim_amip.nc Field=siconc_clim_amip
+2025-07-22 12:46:34,555 - isca - DEBUG - 
+2025-07-22 12:46:34,555 - isca - DEBUG - Abort(1) on node 0 (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 0
+2025-07-22 12:46:34,555 - isca - DEBUG - Abort(1) on node 3 (rank 3 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 3
+2025-07-22 12:46:34,555 - isca - DEBUG - Abort(1) on node 1 (rank 1 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 1
+2025-07-22 12:46:34,555 - isca - DEBUG - Abort(1) on node 2 (rank 2 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 2
+Exception in thread background thread for pid 2870711:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+2025-07-22 12:46:34,667 - isca - ERROR - Run 1 failed. See log for details.
+2025-07-22 12:46:34,667 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 285, in run
+    proc.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth6_co2360/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 80, in <module>
+    exp.run(1, use_restart=False, num_cores=NCORES)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 299, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

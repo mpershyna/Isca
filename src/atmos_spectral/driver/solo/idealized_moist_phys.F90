@@ -569,7 +569,7 @@ z_surf = z_surf/grav
 if(trim(land_option) .eq. 'input')then
 ! read in land nc file
 ! adapted from spectral_init_cond.F90
-
+       print *, 'Entered land_option=input'
        if(file_exist(trim(land_file_name))) then
          call mpp_get_global_domain(grid_domain, xsize=global_num_lon, ysize=global_num_lat)
          call field_size(trim(land_file_name), trim(land_field_name), siz)
@@ -595,6 +595,10 @@ if(trim(land_option) .eq. 'input')then
 elseif(trim(land_option) .eq. 'zsurf')then
     ! wherever zsurf is greater than some threshold height then make land = .true.
     where ( z_surf > 10. ) land = .true.
+
+else
+    print *, 'did not enter input or zsurf land_option'
+
 endif
 
 !option to alter surface roughness length over land

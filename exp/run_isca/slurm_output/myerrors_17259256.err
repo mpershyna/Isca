@@ -1,0 +1,88 @@
+2025-05-28 13:42:15,016 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-05-28 13:42:16,312 - isca - INFO - SOCRATES compilation disabled.
+2025-05-28 13:42:16,398 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run'
+2025-05-28 13:42:19,174 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/input.nml'
+2025-05-28 13:42:19,180 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/field_table'
+2025-05-28 13:42:19,201 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/diag_table'
+2025-05-28 13:42:19,250 - isca - INFO - Running without restart file
+2025-05-28 13:42:19,262 - isca - INFO - Beginning run 1
+2025-05-28 13:42:19,273 - isca - INFO - process running as 2864016
+2025-05-28 13:42:19,282 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-28 13:42:20,852 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,852 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,852 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,853 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,853 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,854 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,854 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,854 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,854 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,854 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,855 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,855 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,856 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,858 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,865 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:20,870 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:42:21,556 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-05-28 13:42:21,556 - isca - DEBUG - &MPP_IO_NML
+2025-05-28 13:42:21,556 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-05-28 13:42:21,556 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-05-28 13:42:21,556 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-05-28 13:42:21,556 - isca - DEBUG - SHUFFLE =           0,
+2025-05-28 13:42:21,556 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-05-28 13:42:21,556 - isca - DEBUG - /
+2025-05-28 13:42:21,556 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-05-28 13:42:21,557 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-05-28 13:42:21,590 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-05-28 13:42:21,590 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-05-28 13:42:21,590 - isca - DEBUG - X-AXIS =  128
+2025-05-28 13:42:21,590 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-05-28 13:42:21,710 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-05-28 13:42:21,745 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Frierson Quasi-Equilibrium convection scheme.
+2025-05-28 13:42:21,848 - isca - DEBUG - NOTE from PE    0: two_stream_gray_rad: Using Frierson (2006) radiation scheme.
+2025-05-28 13:42:25,311 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-05-28 13:42:28,780 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-05-28 13:42:32,227 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-05-28 13:42:35,659 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-05-28 13:42:39,126 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-05-28 13:42:42,625 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-05-28 13:42:46,047 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-05-28 13:42:49,476 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-05-28 13:42:52,879 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-05-28 13:42:56,266 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-05-28 13:42:59,604 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-05-28 13:43:02,948 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-05-28 13:43:06,306 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-05-28 13:43:09,648 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-05-28 13:43:12,994 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-05-28 13:43:16,342 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-05-28 13:43:19,715 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-05-28 13:43:23,066 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-05-28 13:43:26,416 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-05-28 13:43:29,769 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-05-28 13:43:33,183 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-05-28 13:43:36,599 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-05-28 13:43:40,044 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-05-28 13:43:43,503 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-05-28 13:43:46,985 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-05-28 13:43:50,451 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-05-28 13:43:53,880 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-05-28 13:43:57,301 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-05-28 13:44:00,718 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-05-28 13:44:04,083 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-05-28 13:44:04,160 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     327680.
+2025-05-28 13:44:04,258 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=       40960
+2025-05-28 13:44:04,258 - isca - DEBUG - 
+2025-05-28 13:44:04,259 - isca - DEBUG - Tabulating mpp_clock statistics across     16 PEs...
+2025-05-28 13:44:04,259 - isca - DEBUG - 
+2025-05-28 13:44:04,259 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-05-28 13:44:04,260 - isca - DEBUG - Total runtime                       102.712012    102.712570    102.712290      0.000161  1.000     0     0    15
+2025-05-28 13:44:04,260 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-05-28 13:44:04,400 - isca - INFO - Run 1 complete
+2025-05-28 13:44:05,870 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-05-28 13:44:10,409 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/northlandBright/restarts/res0001.tar.gz
+2025-05-28 13:44:10,442 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/northlandBright/run0001/input.nml'
+2025-05-28 13:44:10,454 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/northlandBright/run0001/field_table'
+2025-05-28 13:44:10,486 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/northlandBright/run0001/diag_table'
+2025-05-28 13:44:13,396 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run'

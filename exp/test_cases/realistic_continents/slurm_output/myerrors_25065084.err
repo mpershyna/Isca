@@ -1,0 +1,44 @@
+2025-07-17 14:29:58,015 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-07-17 14:29:59,128 - isca - INFO - SOCRATES compilation disabled.
+2025-07-17 14:29:59,134 - isca - DEBUG - Making directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300'
+2025-07-17 14:29:59,173 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-07-17 14:29:59,198 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300/run'
+2025-07-17 14:29:59,246 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-07-17 14:29:59,270 - isca - INFO - Running compiler
+2025-07-17 14:29:59,290 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-17 14:30:00,217 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-07-17 14:30:02,024 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-07-17 14:30:02,389 - isca - INFO - make: Nothing to be done for 'all'.
+2025-07-17 14:30:02,658 - isca - INFO - make: 'isca.x' is up to date.
+2025-07-17 14:30:02,661 - isca - INFO - Compilation complete.
+2025-07-17 14:30:02,698 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300/run'
+2025-07-17 14:30:04,852 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300/run/input.nml'
+2025-07-17 14:30:04,857 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300/run/field_table'
+2025-07-17 14:30:04,880 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300/run/diag_table'
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 75, in <module>
+    exp.run(1, use_restart=False, num_cores=NCORES)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 233, in run
+    sh.cp([filename, P(indir, os.path.split(filename)[1])])
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1511, in __call__
+    rc = self.__class__.RunningCommandCls(cmd, call_args, stdin, stdout, stderr)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 734, in __init__
+    self.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/cp /n/home01/mpershyna/test_ISCA/Isca/input/land_masks/GapWidth1_land.nc /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth1_co2300/run/INPUT/GapWidth1_land.nc
+
+  STDOUT:
+
+
+  STDERR:
+/usr/bin/cp: cannot stat '/n/home01/mpershyna/test_ISCA/Isca/input/land_masks/GapWidth1_land.nc': No such file or directory
+

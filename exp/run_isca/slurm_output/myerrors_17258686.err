@@ -1,0 +1,102 @@
+2025-05-28 13:29:29,492 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-05-28 13:29:30,782 - isca - INFO - SOCRATES compilation disabled.
+2025-05-28 13:29:30,858 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run'
+2025-05-28 13:29:33,689 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/input.nml'
+2025-05-28 13:29:33,695 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/field_table'
+2025-05-28 13:29:33,718 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/diag_table'
+2025-05-28 13:29:33,764 - isca - INFO - Running without restart file
+2025-05-28 13:29:33,777 - isca - INFO - Beginning run 1
+2025-05-28 13:29:33,787 - isca - INFO - process running as 2862016
+2025-05-28 13:29:33,797 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-05-28 13:29:35,359 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,362 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,362 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,363 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,363 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,363 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,363 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,364 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,364 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,364 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,365 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,365 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,365 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,367 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,367 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,372 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-05-28 13:29:35,885 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-05-28 13:29:35,885 - isca - DEBUG - &MPP_IO_NML
+2025-05-28 13:29:35,885 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-05-28 13:29:35,885 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-05-28 13:29:35,885 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-05-28 13:29:35,885 - isca - DEBUG - SHUFFLE =           0,
+2025-05-28 13:29:35,885 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-05-28 13:29:35,885 - isca - DEBUG - /
+2025-05-28 13:29:35,885 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-05-28 13:29:35,885 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-05-28 13:29:35,927 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-05-28 13:29:35,927 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-05-28 13:29:35,927 - isca - DEBUG - X-AXIS =  128
+2025-05-28 13:29:35,927 - isca - DEBUG - Y-AXIS =    4   4   4   4   4   4   4   4   4   4   4   4   4   4   4   4
+2025-05-28 13:29:36,000 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-05-28 13:29:36,009 - isca - DEBUG - 
+2025-05-28 13:29:36,009 - isca - DEBUG - FATAL from PE    0: check_nml_error in fms_mod:  Unknown error while reading namelist idealized_moist_phys_nml, (IOSTAT =           18 )
+2025-05-28 13:29:36,009 - isca - DEBUG - 
+2025-05-28 13:29:36,009 - isca - DEBUG - 
+2025-05-28 13:29:36,009 - isca - DEBUG - FATAL from PE    0: check_nml_error in fms_mod:  Unknown error while reading namelist idealized_moist_phys_nml, (IOSTAT =           18 )
+2025-05-28 13:29:36,009 - isca - DEBUG - 
+2025-05-28 13:29:36,009 - isca - DEBUG - Abort(1) on node 0 (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 0
+Exception in thread background thread for pid 2862016:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+2025-05-28 13:29:36,144 - isca - ERROR - Run 1 failed. See log for details.
+2025-05-28 13:29:36,144 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 285, in run
+    proc.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandBright/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/run_isca/./isca", line 51, in <module>
+    exp.run(1, use_restart=False, num_cores=args.num_cores)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 299, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

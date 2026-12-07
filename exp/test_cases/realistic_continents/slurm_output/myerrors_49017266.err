@@ -1,0 +1,213 @@
+2025-12-04 20:06:01,234 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-12-04 20:06:03,502 - isca - INFO - SOCRATES compilation disabled.
+2025-12-04 20:06:03,513 - isca - DEBUG - Making directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600'
+2025-12-04 20:06:03,569 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-12-04 20:06:03,598 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600/run'
+2025-12-04 20:06:03,667 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-12-04 20:06:03,704 - isca - INFO - Running compiler
+2025-12-04 20:06:03,736 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-12-04 20:06:05,548 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-12-04 20:06:11,204 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-12-04 20:06:11,907 - isca - INFO - make: Nothing to be done for 'all'.
+2025-12-04 20:06:12,307 - isca - INFO - make: 'isca.x' is up to date.
+2025-12-04 20:06:12,309 - isca - INFO - Compilation complete.
+2025-12-04 20:06:12,358 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600/run'
+2025-12-04 20:06:15,620 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600/run/input.nml'
+2025-12-04 20:06:15,626 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600/run/field_table'
+2025-12-04 20:06:15,670 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600/run/diag_table'
+2025-12-04 20:06:15,814 - isca - INFO - Running without restart file
+2025-12-04 20:06:15,832 - isca - INFO - Beginning run 1
+2025-12-04 20:06:15,847 - isca - INFO - process running as 1019665
+2025-12-04 20:06:15,859 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-12-04 20:06:18,665 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-12-04 20:06:18,665 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-12-04 20:06:18,665 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-12-04 20:06:18,665 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-12-04 20:06:20,023 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-12-04 20:06:20,025 - isca - DEBUG - &MPP_IO_NML
+2025-12-04 20:06:20,025 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-12-04 20:06:20,025 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-12-04 20:06:20,026 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-12-04 20:06:20,026 - isca - DEBUG - SHUFFLE =           0,
+2025-12-04 20:06:20,026 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-12-04 20:06:20,026 - isca - DEBUG - /
+2025-12-04 20:06:20,032 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-12-04 20:06:20,035 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-12-04 20:06:20,080 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-12-04 20:06:20,094 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-12-04 20:06:20,094 - isca - DEBUG - X-AXIS =  128
+2025-12-04 20:06:20,094 - isca - DEBUG - Y-AXIS =   16  16  16  16
+2025-12-04 20:06:20,176 - isca - DEBUG - Message from subroutine regularize: lambda=  1.00000000E-07  fraction_smoothed=  3.32996833E-01
+2025-12-04 20:06:20,178 - isca - DEBUG - Message from subroutine regularize: lambda=  2.00000000E-07  fraction_smoothed=  4.27244378E-01
+2025-12-04 20:06:20,181 - isca - DEBUG - Message from subroutine regularize: lambda=  5.95506981E-07  fraction_smoothed=  6.24173077E-01
+2025-12-04 20:06:20,186 - isca - DEBUG - Message from subroutine regularize: lambda=  9.48633651E-07  fraction_smoothed=  7.08755612E-01
+2025-12-04 20:06:20,192 - isca - DEBUG - Message from subroutine regularize: lambda=  1.32957313E-06  fraction_smoothed=  7.64227308E-01
+2025-12-04 20:06:20,199 - isca - DEBUG - Message from subroutine regularize: lambda=  1.57523410E-06  fraction_smoothed=  7.89588033E-01
+2025-12-04 20:06:20,203 - isca - DEBUG - Message from subroutine regularize: lambda=  1.67609138E-06  fraction_smoothed=  7.98416297E-01
+2025-12-04 20:06:20,207 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69418418E-06  fraction_smoothed=  7.99918309E-01
+2025-12-04 20:06:20,211 - isca - DEBUG - Message from subroutine regularize: lambda=  1.69418418E-06  fraction_smoothed=  7.99918309E-01
+2025-12-04 20:06:20,211 - isca - DEBUG - 
+2025-12-04 20:06:20,211 - isca - DEBUG - Message from subroutine get_topography:
+2025-12-04 20:06:20,211 - isca - DEBUG - lambda=  1.69418418E-06  fraction_smoothed=  7.99918309E-01
+2025-12-04 20:06:20,211 - isca - DEBUG - 
+2025-12-04 20:06:20,235 - isca - DEBUG - mean surface pressure= 973.2448 mb
+2025-12-04 20:06:20,276 - isca - DEBUG - Entered land_option=input
+2025-12-04 20:06:20,277 - isca - DEBUG - Entered land_option=input
+2025-12-04 20:06:20,277 - isca - DEBUG - Entered land_option=input
+2025-12-04 20:06:20,278 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Betts-Miller convection scheme.
+2025-12-04 20:06:20,279 - isca - DEBUG - Entered land_option=input
+2025-12-04 20:06:20,289 - isca - DEBUG - 
+2025-12-04 20:06:20,289 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-12-04 20:06:20,289 - isca - DEBUG - 
+2025-12-04 20:06:20,289 - isca - DEBUG - 
+2025-12-04 20:06:20,289 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-12-04 20:06:20,289 - isca - DEBUG - 
+2025-12-04 20:06:20,289 - isca - DEBUG - 
+2025-12-04 20:06:20,289 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,290 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,290 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,290 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-12-04 20:06:20,290 - isca - DEBUG - 
+2025-12-04 20:06:20,298 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ami_qflux_ctrl_ice_4320.nc is a year-independent climatology file
+2025-12-04 20:06:20,298 - isca - DEBUG - Initializing src field : ami_qflux_ctrl_ice_4320
+2025-12-04 20:06:20,318 - isca - DEBUG - NOTE from PE    0: interpolator_mod :siconc_clim_amip.nc is a year-independent climatology file
+2025-12-04 20:06:20,318 - isca - DEBUG - Initializing src field : siconc_clim_amip
+2025-12-04 20:06:20,375 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-12-04 20:06:20,375 - isca - DEBUG - Initializing src field : ozone_1990
+2025-12-04 20:06:29,613 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth) NOT registered
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_conv) NOT registered
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_cond) NOT registered
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,617 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_lh) NOT registered
+2025-12-04 20:06:29,617 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth) NOT registered
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_conv) NOT registered
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_cond) NOT registered
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:29,618 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_lh) NOT registered
+2025-12-04 20:06:29,618 - isca - DEBUG - 
+2025-12-04 20:06:49,456 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-12-04 20:06:50,496 - isca - DEBUG - 
+2025-12-04 20:06:50,497 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth) NOT registered
+2025-12-04 20:06:50,497 - isca - DEBUG - 
+2025-12-04 20:06:50,497 - isca - DEBUG - 
+2025-12-04 20:06:50,497 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_conv) NOT registered
+2025-12-04 20:06:50,497 - isca - DEBUG - 
+2025-12-04 20:06:50,497 - isca - DEBUG - 
+2025-12-04 20:06:50,497 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_cond) NOT registered
+2025-12-04 20:06:50,497 - isca - DEBUG - 
+2025-12-04 20:06:50,497 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_lh) NOT registered
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth) NOT registered
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_conv) NOT registered
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_cond) NOT registered
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - DEBUG - 
+2025-12-04 20:06:50,498 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_lh) NOT registered
+2025-12-04 20:06:50,499 - isca - DEBUG - 
+2025-12-04 20:07:17,051 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-12-04 20:07:44,593 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-12-04 20:08:12,201 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-12-04 20:08:39,810 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-12-04 20:09:07,499 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-12-04 20:09:35,148 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-12-04 20:10:02,771 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-12-04 20:10:30,598 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-12-04 20:10:58,356 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-12-04 20:11:26,073 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-12-04 20:11:53,875 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-12-04 20:12:21,636 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-12-04 20:12:49,468 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-12-04 20:13:17,158 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-12-04 20:13:44,898 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-12-04 20:14:12,678 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-12-04 20:14:40,310 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-12-04 20:15:08,122 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-12-04 20:15:35,839 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-12-04 20:16:03,534 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-12-04 20:16:31,165 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-12-04 20:16:58,817 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-12-04 20:17:26,423 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-12-04 20:17:54,131 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-12-04 20:18:21,709 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-12-04 20:18:49,237 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-12-04 20:19:16,737 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-12-04 20:19:44,331 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-12-04 20:20:11,825 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-12-04 20:20:11,848 - isca - DEBUG - 
+2025-12-04 20:20:11,848 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth) NOT registered
+2025-12-04 20:20:11,848 - isca - DEBUG - 
+2025-12-04 20:20:11,848 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_conv) NOT registered
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_cond) NOT registered
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_lh) NOT registered
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth) NOT registered
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - DEBUG - 
+2025-12-04 20:20:11,849 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_conv) NOT registered
+2025-12-04 20:20:11,850 - isca - DEBUG - 
+2025-12-04 20:20:11,850 - isca - DEBUG - 
+2025-12-04 20:20:11,850 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_cond) NOT registered
+2025-12-04 20:20:11,850 - isca - DEBUG - 
+2025-12-04 20:20:11,850 - isca - DEBUG - 
+2025-12-04 20:20:11,850 - isca - WARNING - WARNING from PE    0: diag_util_mod::opening_file: module/field_name (atmosphere/bucket_depth_lh) NOT registered
+2025-12-04 20:20:11,850 - isca - DEBUG - 
+2025-12-04 20:20:11,884 - isca - DEBUG - 
+2025-12-04 20:20:11,884 - isca - WARNING - WARNING from PE    0: diag_manager_mod::closing_file: module/output_field rrtm_radiation/rrtm_albedo, skip one time level, maybe send_data never called
+2025-12-04 20:20:11,884 - isca - DEBUG - 
+2025-12-04 20:20:11,884 - isca - DEBUG - 
+2025-12-04 20:20:11,884 - isca - WARNING - WARNING from PE    0: diag_manager_mod::closing_file: module/output_field rrtm_radiation/rrtm_albedo, skip one time level, maybe send_data never called
+2025-12-04 20:20:11,884 - isca - DEBUG - 
+2025-12-04 20:20:11,905 - isca - DEBUG - 
+2025-12-04 20:20:11,906 - isca - WARNING - WARNING from PE    0: diag_manager_mod::closing_file: module/output_field rrtm_radiation/rrtm_albedo, skip one time level, maybe send_data never called
+2025-12-04 20:20:11,906 - isca - DEBUG - 
+2025-12-04 20:20:11,906 - isca - DEBUG - 
+2025-12-04 20:20:11,906 - isca - WARNING - WARNING from PE    0: diag_manager_mod::closing_file: module/output_field rrtm_radiation/rrtm_albedo, skip one time level, maybe send_data never called
+2025-12-04 20:20:11,906 - isca - DEBUG - 
+2025-12-04 20:20:11,928 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     327680.
+2025-12-04 20:20:12,065 - isca - DEBUG - MPP_DOMAINS_STACK high water mark=      163840
+2025-12-04 20:20:12,068 - isca - DEBUG - 
+2025-12-04 20:20:12,068 - isca - DEBUG - Tabulating mpp_clock statistics across      4 PEs...
+2025-12-04 20:20:12,068 - isca - DEBUG - 
+2025-12-04 20:20:12,068 - isca - DEBUG - tmin          tmax          tavg          tstd  tfrac grain pemin pemax
+2025-12-04 20:20:12,069 - isca - DEBUG - Total runtime                       832.042700    832.047460    832.045239      0.001717  1.000     0     0     3
+2025-12-04 20:20:12,069 - isca - DEBUG - MPP_STACK high water mark=           0
+2025-12-04 20:20:12,261 - isca - INFO - Run 1 complete
+2025-12-04 20:20:14,782 - isca - DEBUG - atmos_monthly.nc combined and copied to data directory
+2025-12-04 20:20:20,271 - isca - DEBUG - atmos_daily.nc combined and copied to data directory
+2025-12-04 20:20:36,037 - isca - DEBUG - atmos_6_hourly.nc combined and copied to data directory
+2025-12-04 20:20:42,401 - isca - INFO - Restart archive created at /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/WWC_test_co2600/restarts/res0001.tar.gz
+2025-12-04 20:20:42,454 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/WWC_test_co2600/run0001/input.nml'
+2025-12-04 20:20:42,466 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/WWC_test_co2600/run0001/field_table'
+2025-12-04 20:20:42,517 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/data/WWC_test_co2600/run0001/diag_table'
+2025-12-04 20:20:46,069 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/WWC_test_co2600/run'

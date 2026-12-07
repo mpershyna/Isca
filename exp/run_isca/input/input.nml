@@ -5,7 +5,7 @@
 &damping_driver_nml
     do_conserve_energy = .true.
     do_rayleigh = .true.
-    sponge_pbottom = 50.0
+    sponge_pbottom = 150.0
     trayfric = -0.5
 /
 
@@ -28,22 +28,22 @@
 /
 
 &idealized_moist_phys_nml
+    bucket = .true.
     convection_scheme = 'SIMPLE_BETTS_MILLER'
     do_damping = .true.
-    do_rrtm_radiation = .false.
+    do_rrtm_radiation = .true.
     do_simple = .true.
     do_virtual = .false.
+    init_bucket_depth_land = 0.1
+    land_file_name = 'INPUT/northland_t42.nc'
+    land_option = 'input'
+    max_bucket_depth_land = 0.15
     mixed_layer_bc = .true.
-    roughness_heat = 3.21e-05
-    roughness_moist = 3.21e-05
-    roughness_mom = 3.21e-05
+    roughness_heat = 0.0002
+    roughness_moist = 0.0002
+    roughness_mom = 0.0002
     turb = .true.
-    two_stream_gray = .true.
-/
-
-&two_stream_gray_rad_nml
-    do_seasonal     = .true.,
-    atm_abs        = 0.2
+    two_stream_gray = .false.
 /
 
 &lscale_cond_nml
@@ -54,18 +54,21 @@
 &main_nml
     calendar = 'thirty_day'
     current_date = 1, 1, 1, 0, 0, 0
-    days = 30
-    dt_atmos = 600
+    days = 7200
+    dt_atmos = 720
     hours = 0
     minutes = 0
     seconds = 0
 /
 
 &mixed_layer_nml
-    albedo_value = 0.205
-    depth = 100
-    do_qflux = .true.
+    albedo_value = 0.25
+    depth = 20.0
+    do_qflux = .false.
     evaporation = .true.
+    land_albedo_prefactor = 1.3
+    land_h_capacity_prefactor = 0.1
+    land_option = 'input'
     prescribe_initial_dist = .true.
     tconst = 285.0
 /
@@ -76,8 +79,11 @@
     rhbm = 0.7
 /
 
-&qflux_nml
-    qflux_amp = 30.0
+&rrtm_radiation_nml
+    do_read_ozone = .true.
+    dt_rad = 3600
+    ozone_file = 'ozone_1990'
+    solr_cnst = 1360.0
 /
 
 &sat_vapor_pres_nml
@@ -92,7 +98,7 @@
     reference_sea_level_press = 100000.0
     robert_coeff = 0.03
     scale_heights = 11.0
-    surf_res = 0.5
+    surf_res = 0.2
     valid_range_t = 100.0, 800.0
     vert_coord_option = 'uneven_sigma'
     water_correction_limit = 20000.0

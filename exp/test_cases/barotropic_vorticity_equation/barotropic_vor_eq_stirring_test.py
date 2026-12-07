@@ -3,9 +3,11 @@ import os
 import numpy as np
 
 from isca import BarotropicCodeBase, DiagTable, Experiment, Namelist, GFDL_BASE
+print("Using GFDL_BASE =", GFDL_BASE)
 
 NCORES = 8
 base_dir = os.path.dirname(os.path.realpath(__file__))
+print(f'base_dir={base_dir}')
 # a CodeBase can be a directory on the computer,
 # useful for iterative development
 cb = BarotropicCodeBase.from_directory(GFDL_BASE)

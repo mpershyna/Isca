@@ -1,0 +1,28 @@
+2025-07-09 00:17:42,005 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-07-09 00:17:44,401 - isca - INFO - SOCRATES compilation disabled.
+2025-07-09 00:17:44,526 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_LandBelt/run'
+2025-07-09 00:17:44,609 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-07-09 00:17:44,650 - isca - INFO - Running compiler
+2025-07-09 00:17:44,687 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-09 00:17:46,408 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-07-09 00:18:02,659 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-07-09 00:18:03,701 - isca - INFO - make: Nothing to be done for 'all'.
+2025-07-09 00:18:04,087 - isca - INFO - make: 'isca.x' is up to date.
+2025-07-09 00:18:04,089 - isca - INFO - Compilation complete.
+2025-07-09 00:18:04,107 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-07-09 00:18:04,140 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_LandBelt/run'
+2025-07-09 00:18:07,203 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_LandBelt/run/input.nml'
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 75, in <module>
+    exp.run(1, use_restart=False, num_cores=NCORES)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 228, in run
+    self.write_namelist(self.rundir)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 152, in write_namelist
+    self.namelist.write(namelist_file)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/f90nml/namelist.py", line 602, in write
+    raise IOError('File {0} already exists.'.format(nml_path))
+OSError: File /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_LandBelt/run/input.nml already exists.

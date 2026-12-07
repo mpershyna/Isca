@@ -1,0 +1,3 @@
+[2025-10-10T17:34:34.118] error: *** JOB 40764330 ON holy7c22505 CANCELLED AT 2025-10-10T17:34:34 DUE to SIGNAL Terminated ***
+[2025-10-10T17:34:34.129] error: slurm task_prolog did not exit normally. reason: 
+[2025-10-10T17:34:34.129] error: TaskProlog failed status=1

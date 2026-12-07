@@ -1,0 +1,2 @@
+sbatch: error: Batch job submission failed: Requested time limit is invalid (missing or exceeds some limit)
+[2025-10-22T16:02:28.907] error: *** JOB 42766929 ON holy7c16603 CANCELLED AT 2025-10-22T16:02:28 DUE to SIGNAL Terminated ***

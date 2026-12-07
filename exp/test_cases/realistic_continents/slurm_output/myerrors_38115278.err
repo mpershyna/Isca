@@ -1,0 +1,340 @@
+2025-09-30 18:04:48,560 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-09-30 18:04:49,485 - isca - INFO - SOCRATES compilation disabled.
+2025-09-30 18:04:49,490 - isca - DEBUG - Making directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420'
+2025-09-30 18:04:49,512 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-09-30 18:04:49,528 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run'
+2025-09-30 18:04:49,560 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-09-30 18:04:49,579 - isca - INFO - Running compiler
+2025-09-30 18:04:49,590 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-30 18:04:50,326 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-09-30 18:04:51,789 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-09-30 18:04:52,077 - isca - INFO - make: Nothing to be done for 'all'.
+2025-09-30 18:04:52,305 - isca - INFO - make: 'isca.x' is up to date.
+2025-09-30 18:04:52,306 - isca - INFO - Compilation complete.
+2025-09-30 18:04:52,333 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run'
+2025-09-30 18:04:54,383 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run/input.nml'
+2025-09-30 18:04:54,388 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run/field_table'
+2025-09-30 18:04:54,404 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run/diag_table'
+2025-09-30 18:04:54,467 - isca - INFO - Running without restart file
+2025-09-30 18:04:54,474 - isca - INFO - Beginning run 1
+2025-09-30 18:04:54,480 - isca - INFO - process running as 1226877
+2025-09-30 18:04:54,486 - isca - DEBUG - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,879 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,881 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,881 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,881 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:55,881 - isca - WARNING - MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra process manager was found
+2025-09-30 18:04:56,811 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to    32768.
+2025-09-30 18:04:56,814 - isca - DEBUG - &MPP_IO_NML
+2025-09-30 18:04:56,814 - isca - DEBUG - HEADER_BUFFER_VAL       =       16384,
+2025-09-30 18:04:56,814 - isca - DEBUG - GLOBAL_FIELD_ON_ROOT_PE = T,
+2025-09-30 18:04:56,814 - isca - DEBUG - IO_CLOCKS_ON    = F,
+2025-09-30 18:04:56,814 - isca - DEBUG - SHUFFLE =           0,
+2025-09-30 18:04:56,814 - isca - DEBUG - DEFLATE_LEVEL   =          -1
+2025-09-30 18:04:56,814 - isca - DEBUG - /
+2025-09-30 18:04:56,817 - isca - DEBUG - NOTE from PE    0: MPP_IO_SET_STACK_SIZE: stack size set to     131072.
+2025-09-30 18:04:56,819 - isca - DEBUG - NOTE from PE    0: MPP_DOMAINS_SET_STACK_SIZE: stack size set to   600000.
+2025-09-30 18:04:56,849 - isca - DEBUG - starting            1  OpenMP threads per MPI-task
+2025-09-30 18:04:56,860 - isca - DEBUG - ATMOS MODEL DOMAIN DECOMPOSITION
+2025-09-30 18:04:56,860 - isca - DEBUG - X-AXIS =  256
+2025-09-30 18:04:56,860 - isca - DEBUG - Y-AXIS =    8   8   8   8   8   8   8   8   8   8   8   8   8   8   8   8
+2025-09-30 18:04:56,914 - isca - DEBUG - mean surface pressure=1000.0000 mb
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,932 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,934 - isca - DEBUG - NOTE from PE    0: idealized_moist_phys: Using Frierson Quasi-Equilibrium convection scheme.
+2025-09-30 18:04:56,935 - isca - DEBUG - Entered land_option=input
+2025-09-30 18:04:56,979 - isca - DEBUG - 
+2025-09-30 18:04:56,979 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-09-30 18:04:56,979 - isca - DEBUG - 
+2025-09-30 18:04:56,979 - isca - DEBUG - 
+2025-09-30 18:04:56,979 - isca - WARNING - WARNING from PE    0: diag_manager_mod::register_static_field: module/field mixed_layer/ml_heat_cap is STATIC.  Cannot perform time operations average, maximum, or minimum on static fields.  Setting the time operation to "NONE" for this field.
+2025-09-30 18:04:56,979 - isca - DEBUG - 
+2025-09-30 18:04:57,012 - isca - DEBUG - NOTE from PE    0: interpolator_mod :ozone_1990.nc is a year-independent climatology file
+2025-09-30 18:04:57,012 - isca - DEBUG - Initializing src field : ozone_1990
+2025-09-30 18:05:41,330 - isca - DEBUG - Integration completed through    1 Jan  2   0: 0: 0
+2025-09-30 18:06:25,613 - isca - DEBUG - Integration completed through    1 Jan  3   0: 0: 0
+2025-09-30 18:07:10,032 - isca - DEBUG - Integration completed through    1 Jan  4   0: 0: 0
+2025-09-30 18:07:54,582 - isca - DEBUG - Integration completed through    1 Jan  5   0: 0: 0
+2025-09-30 18:08:39,319 - isca - DEBUG - Integration completed through    1 Jan  6   0: 0: 0
+2025-09-30 18:09:24,211 - isca - DEBUG - Integration completed through    1 Jan  7   0: 0: 0
+2025-09-30 18:10:09,077 - isca - DEBUG - Integration completed through    1 Jan  8   0: 0: 0
+2025-09-30 18:10:53,974 - isca - DEBUG - Integration completed through    1 Jan  9   0: 0: 0
+2025-09-30 18:11:38,851 - isca - DEBUG - Integration completed through    1 Jan 10   0: 0: 0
+2025-09-30 18:12:23,778 - isca - DEBUG - Integration completed through    1 Jan 11   0: 0: 0
+2025-09-30 18:13:08,627 - isca - DEBUG - Integration completed through    1 Jan 12   0: 0: 0
+2025-09-30 18:13:53,541 - isca - DEBUG - Integration completed through    1 Jan 13   0: 0: 0
+2025-09-30 18:14:38,481 - isca - DEBUG - Integration completed through    1 Jan 14   0: 0: 0
+2025-09-30 18:15:23,557 - isca - DEBUG - Integration completed through    1 Jan 15   0: 0: 0
+2025-09-30 18:16:08,572 - isca - DEBUG - Integration completed through    1 Jan 16   0: 0: 0
+2025-09-30 18:16:53,597 - isca - DEBUG - Integration completed through    1 Jan 17   0: 0: 0
+2025-09-30 18:17:38,640 - isca - DEBUG - Integration completed through    1 Jan 18   0: 0: 0
+2025-09-30 18:18:23,641 - isca - DEBUG - Integration completed through    1 Jan 19   0: 0: 0
+2025-09-30 18:19:08,618 - isca - DEBUG - Integration completed through    1 Jan 20   0: 0: 0
+2025-09-30 18:19:53,583 - isca - DEBUG - Integration completed through    1 Jan 21   0: 0: 0
+2025-09-30 18:20:38,533 - isca - DEBUG - Integration completed through    1 Jan 22   0: 0: 0
+2025-09-30 18:21:23,495 - isca - DEBUG - Integration completed through    1 Jan 23   0: 0: 0
+2025-09-30 18:22:08,405 - isca - DEBUG - Integration completed through    1 Jan 24   0: 0: 0
+2025-09-30 18:22:53,297 - isca - DEBUG - Integration completed through    1 Jan 25   0: 0: 0
+2025-09-30 18:23:38,173 - isca - DEBUG - Integration completed through    1 Jan 26   0: 0: 0
+2025-09-30 18:24:23,089 - isca - DEBUG - Integration completed through    1 Jan 27   0: 0: 0
+2025-09-30 18:25:07,988 - isca - DEBUG - Integration completed through    1 Jan 28   0: 0: 0
+2025-09-30 18:25:52,932 - isca - DEBUG - Integration completed through    1 Jan 29   0: 0: 0
+2025-09-30 18:26:37,880 - isca - DEBUG - Integration completed through    1 Jan 30   0: 0: 0
+2025-09-30 18:27:22,835 - isca - DEBUG - Integration completed through    1 Feb  1   0: 0: 0
+2025-09-30 18:28:07,874 - isca - DEBUG - Integration completed through    1 Feb  2   0: 0: 0
+2025-09-30 18:28:52,876 - isca - DEBUG - Integration completed through    1 Feb  3   0: 0: 0
+2025-09-30 18:29:37,931 - isca - DEBUG - Integration completed through    1 Feb  4   0: 0: 0
+2025-09-30 18:30:23,021 - isca - DEBUG - Integration completed through    1 Feb  5   0: 0: 0
+2025-09-30 18:31:08,144 - isca - DEBUG - Integration completed through    1 Feb  6   0: 0: 0
+2025-09-30 18:31:53,280 - isca - DEBUG - Integration completed through    1 Feb  7   0: 0: 0
+2025-09-30 18:32:38,466 - isca - DEBUG - Integration completed through    1 Feb  8   0: 0: 0
+2025-09-30 18:33:23,676 - isca - DEBUG - Integration completed through    1 Feb  9   0: 0: 0
+2025-09-30 18:34:08,947 - isca - DEBUG - Integration completed through    1 Feb 10   0: 0: 0
+2025-09-30 18:34:54,296 - isca - DEBUG - Integration completed through    1 Feb 11   0: 0: 0
+2025-09-30 18:35:39,681 - isca - DEBUG - Integration completed through    1 Feb 12   0: 0: 0
+2025-09-30 18:36:25,129 - isca - DEBUG - Integration completed through    1 Feb 13   0: 0: 0
+2025-09-30 18:37:10,613 - isca - DEBUG - Integration completed through    1 Feb 14   0: 0: 0
+2025-09-30 18:37:56,101 - isca - DEBUG - Integration completed through    1 Feb 15   0: 0: 0
+2025-09-30 18:38:41,605 - isca - DEBUG - Integration completed through    1 Feb 16   0: 0: 0
+2025-09-30 18:39:27,121 - isca - DEBUG - Integration completed through    1 Feb 17   0: 0: 0
+2025-09-30 18:40:12,641 - isca - DEBUG - Integration completed through    1 Feb 18   0: 0: 0
+2025-09-30 18:40:58,150 - isca - DEBUG - Integration completed through    1 Feb 19   0: 0: 0
+2025-09-30 18:41:43,691 - isca - DEBUG - Integration completed through    1 Feb 20   0: 0: 0
+2025-09-30 18:42:29,255 - isca - DEBUG - Integration completed through    1 Feb 21   0: 0: 0
+2025-09-30 18:43:14,833 - isca - DEBUG - Integration completed through    1 Feb 22   0: 0: 0
+2025-09-30 18:44:00,433 - isca - DEBUG - Integration completed through    1 Feb 23   0: 0: 0
+2025-09-30 18:44:46,109 - isca - DEBUG - Integration completed through    1 Feb 24   0: 0: 0
+2025-09-30 18:45:31,731 - isca - DEBUG - Integration completed through    1 Feb 25   0: 0: 0
+2025-09-30 18:46:17,312 - isca - DEBUG - Integration completed through    1 Feb 26   0: 0: 0
+2025-09-30 18:47:02,918 - isca - DEBUG - Integration completed through    1 Feb 27   0: 0: 0
+2025-09-30 18:47:48,497 - isca - DEBUG - Integration completed through    1 Feb 28   0: 0: 0
+2025-09-30 18:48:34,078 - isca - DEBUG - Integration completed through    1 Feb 29   0: 0: 0
+2025-09-30 18:49:19,830 - isca - DEBUG - Integration completed through    1 Feb 30   0: 0: 0
+2025-09-30 18:50:05,526 - isca - DEBUG - Integration completed through    1 Mar  1   0: 0: 0
+2025-09-30 18:50:51,191 - isca - DEBUG - Integration completed through    1 Mar  2   0: 0: 0
+2025-09-30 18:51:37,131 - isca - DEBUG - Integration completed through    1 Mar  3   0: 0: 0
+2025-09-30 18:52:22,861 - isca - DEBUG - Integration completed through    1 Mar  4   0: 0: 0
+2025-09-30 18:53:08,364 - isca - DEBUG - Integration completed through    1 Mar  5   0: 0: 0
+2025-09-30 18:53:53,869 - isca - DEBUG - Integration completed through    1 Mar  6   0: 0: 0
+2025-09-30 18:54:39,278 - isca - DEBUG - Integration completed through    1 Mar  7   0: 0: 0
+2025-09-30 18:55:24,343 - isca - DEBUG - Integration completed through    1 Mar  8   0: 0: 0
+2025-09-30 18:56:09,234 - isca - DEBUG - Integration completed through    1 Mar  9   0: 0: 0
+2025-09-30 18:56:53,968 - isca - DEBUG - Integration completed through    1 Mar 10   0: 0: 0
+2025-09-30 18:57:38,605 - isca - DEBUG - Integration completed through    1 Mar 11   0: 0: 0
+2025-09-30 18:58:22,915 - isca - DEBUG - Integration completed through    1 Mar 12   0: 0: 0
+2025-09-30 18:59:07,047 - isca - DEBUG - Integration completed through    1 Mar 13   0: 0: 0
+2025-09-30 18:59:51,017 - isca - DEBUG - Integration completed through    1 Mar 14   0: 0: 0
+2025-09-30 19:00:34,769 - isca - DEBUG - Integration completed through    1 Mar 15   0: 0: 0
+2025-09-30 19:01:18,245 - isca - DEBUG - Integration completed through    1 Mar 16   0: 0: 0
+2025-09-30 19:02:01,486 - isca - DEBUG - Integration completed through    1 Mar 17   0: 0: 0
+2025-09-30 19:02:44,609 - isca - DEBUG - Integration completed through    1 Mar 18   0: 0: 0
+2025-09-30 19:03:27,247 - isca - DEBUG - Integration completed through    1 Mar 19   0: 0: 0
+2025-09-30 19:04:09,523 - isca - DEBUG - Integration completed through    1 Mar 20   0: 0: 0
+2025-09-30 19:04:51,453 - isca - DEBUG - Integration completed through    1 Mar 21   0: 0: 0
+2025-09-30 19:05:33,011 - isca - DEBUG - Integration completed through    1 Mar 22   0: 0: 0
+2025-09-30 19:06:14,041 - isca - DEBUG - Integration completed through    1 Mar 23   0: 0: 0
+2025-09-30 19:06:54,662 - isca - DEBUG - Integration completed through    1 Mar 24   0: 0: 0
+2025-09-30 19:07:34,878 - isca - DEBUG - Integration completed through    1 Mar 25   0: 0: 0
+2025-09-30 19:08:14,407 - isca - DEBUG - Integration completed through    1 Mar 26   0: 0: 0
+2025-09-30 19:08:53,238 - isca - DEBUG - Integration completed through    1 Mar 27   0: 0: 0
+2025-09-30 19:09:31,480 - isca - DEBUG - Integration completed through    1 Mar 28   0: 0: 0
+2025-09-30 19:10:08,760 - isca - DEBUG - Integration completed through    1 Mar 29   0: 0: 0
+2025-09-30 19:10:44,982 - isca - DEBUG - Integration completed through    1 Mar 30   0: 0: 0
+2025-09-30 19:11:20,362 - isca - DEBUG - Integration completed through    1 Apr  1   0: 0: 0
+2025-09-30 19:11:55,742 - isca - DEBUG - Integration completed through    1 Apr  2   0: 0: 0
+2025-09-30 19:12:31,980 - isca - DEBUG - Integration completed through    1 Apr  3   0: 0: 0
+2025-09-30 19:13:09,204 - isca - DEBUG - Integration completed through    1 Apr  4   0: 0: 0
+2025-09-30 19:13:47,188 - isca - DEBUG - Integration completed through    1 Apr  5   0: 0: 0
+2025-09-30 19:14:25,847 - isca - DEBUG - Integration completed through    1 Apr  6   0: 0: 0
+2025-09-30 19:15:05,066 - isca - DEBUG - Integration completed through    1 Apr  7   0: 0: 0
+2025-09-30 19:15:44,977 - isca - DEBUG - Integration completed through    1 Apr  8   0: 0: 0
+2025-09-30 19:16:25,218 - isca - DEBUG - Integration completed through    1 Apr  9   0: 0: 0
+2025-09-30 19:17:05,999 - isca - DEBUG - Integration completed through    1 Apr 10   0: 0: 0
+2025-09-30 19:17:47,317 - isca - DEBUG - Integration completed through    1 Apr 11   0: 0: 0
+2025-09-30 19:18:29,036 - isca - DEBUG - Integration completed through    1 Apr 12   0: 0: 0
+2025-09-30 19:19:10,969 - isca - DEBUG - Integration completed through    1 Apr 13   0: 0: 0
+2025-09-30 19:19:53,373 - isca - DEBUG - Integration completed through    1 Apr 14   0: 0: 0
+2025-09-30 19:20:36,147 - isca - DEBUG - Integration completed through    1 Apr 15   0: 0: 0
+2025-09-30 19:21:19,189 - isca - DEBUG - Integration completed through    1 Apr 16   0: 0: 0
+2025-09-30 19:22:02,566 - isca - DEBUG - Integration completed through    1 Apr 17   0: 0: 0
+2025-09-30 19:22:46,221 - isca - DEBUG - Integration completed through    1 Apr 18   0: 0: 0
+2025-09-30 19:23:30,243 - isca - DEBUG - Integration completed through    1 Apr 19   0: 0: 0
+2025-09-30 19:24:14,411 - isca - DEBUG - Integration completed through    1 Apr 20   0: 0: 0
+2025-09-30 19:24:58,876 - isca - DEBUG - Integration completed through    1 Apr 21   0: 0: 0
+2025-09-30 19:25:43,589 - isca - DEBUG - Integration completed through    1 Apr 22   0: 0: 0
+2025-09-30 19:26:28,469 - isca - DEBUG - Integration completed through    1 Apr 23   0: 0: 0
+2025-09-30 19:27:13,488 - isca - DEBUG - Integration completed through    1 Apr 24   0: 0: 0
+2025-09-30 19:27:58,699 - isca - DEBUG - Integration completed through    1 Apr 25   0: 0: 0
+2025-09-30 19:28:44,066 - isca - DEBUG - Integration completed through    1 Apr 26   0: 0: 0
+2025-09-30 19:29:29,548 - isca - DEBUG - Integration completed through    1 Apr 27   0: 0: 0
+2025-09-30 19:30:15,165 - isca - DEBUG - Integration completed through    1 Apr 28   0: 0: 0
+2025-09-30 19:31:00,895 - isca - DEBUG - Integration completed through    1 Apr 29   0: 0: 0
+2025-09-30 19:31:46,733 - isca - DEBUG - Integration completed through    1 Apr 30   0: 0: 0
+2025-09-30 19:32:32,679 - isca - DEBUG - Integration completed through    1 May  1   0: 0: 0
+2025-09-30 19:33:18,461 - isca - DEBUG - Integration completed through    1 May  2   0: 0: 0
+2025-09-30 19:34:05,050 - isca - DEBUG - Integration completed through    1 May  3   0: 0: 0
+2025-09-30 19:34:51,008 - isca - DEBUG - Integration completed through    1 May  4   0: 0: 0
+2025-09-30 19:35:36,566 - isca - DEBUG - Integration completed through    1 May  5   0: 0: 0
+2025-09-30 19:36:22,577 - isca - DEBUG - Integration completed through    1 May  6   0: 0: 0
+2025-09-30 19:37:08,725 - isca - DEBUG - Integration completed through    1 May  7   0: 0: 0
+2025-09-30 19:37:54,072 - isca - DEBUG - Integration completed through    1 May  8   0: 0: 0
+2025-09-30 19:38:39,565 - isca - DEBUG - Integration completed through    1 May  9   0: 0: 0
+2025-09-30 19:39:26,016 - isca - DEBUG - Integration completed through    1 May 10   0: 0: 0
+2025-09-30 19:40:11,770 - isca - DEBUG - Integration completed through    1 May 11   0: 0: 0
+2025-09-30 19:40:57,346 - isca - DEBUG - Integration completed through    1 May 12   0: 0: 0
+2025-09-30 19:41:43,741 - isca - DEBUG - Integration completed through    1 May 13   0: 0: 0
+2025-09-30 19:42:29,930 - isca - DEBUG - Integration completed through    1 May 14   0: 0: 0
+2025-09-30 19:43:15,671 - isca - DEBUG - Integration completed through    1 May 15   0: 0: 0
+2025-09-30 19:44:01,518 - isca - DEBUG - Integration completed through    1 May 16   0: 0: 0
+2025-09-30 19:44:47,678 - isca - DEBUG - Integration completed through    1 May 17   0: 0: 0
+2025-09-30 19:45:33,466 - isca - DEBUG - Integration completed through    1 May 18   0: 0: 0
+2025-09-30 19:46:19,269 - isca - DEBUG - Integration completed through    1 May 19   0: 0: 0
+2025-09-30 19:47:04,594 - isca - DEBUG - Integration completed through    1 May 20   0: 0: 0
+2025-09-30 19:47:49,813 - isca - DEBUG - Integration completed through    1 May 21   0: 0: 0
+2025-09-30 19:48:35,078 - isca - DEBUG - Integration completed through    1 May 22   0: 0: 0
+2025-09-30 19:49:20,309 - isca - DEBUG - Integration completed through    1 May 23   0: 0: 0
+2025-09-30 19:50:05,545 - isca - DEBUG - Integration completed through    1 May 24   0: 0: 0
+2025-09-30 19:50:50,750 - isca - DEBUG - Integration completed through    1 May 25   0: 0: 0
+2025-09-30 19:51:36,093 - isca - DEBUG - Integration completed through    1 May 26   0: 0: 0
+2025-09-30 19:52:21,456 - isca - DEBUG - Integration completed through    1 May 27   0: 0: 0
+2025-09-30 19:53:06,692 - isca - DEBUG - Integration completed through    1 May 28   0: 0: 0
+2025-09-30 19:53:52,036 - isca - DEBUG - Integration completed through    1 May 29   0: 0: 0
+2025-09-30 19:54:37,380 - isca - DEBUG - Integration completed through    1 May 30   0: 0: 0
+2025-09-30 19:55:22,702 - isca - DEBUG - Integration completed through    1 Jun  1   0: 0: 0
+2025-09-30 19:56:08,000 - isca - DEBUG - Integration completed through    1 Jun  2   0: 0: 0
+2025-09-30 19:56:53,299 - isca - DEBUG - Integration completed through    1 Jun  3   0: 0: 0
+2025-09-30 19:57:38,514 - isca - DEBUG - Integration completed through    1 Jun  4   0: 0: 0
+2025-09-30 19:58:23,774 - isca - DEBUG - Integration completed through    1 Jun  5   0: 0: 0
+2025-09-30 19:59:09,010 - isca - DEBUG - Integration completed through    1 Jun  6   0: 0: 0
+2025-09-30 19:59:54,256 - isca - DEBUG - Integration completed through    1 Jun  7   0: 0: 0
+2025-09-30 20:00:39,628 - isca - DEBUG - Integration completed through    1 Jun  8   0: 0: 0
+2025-09-30 20:01:24,849 - isca - DEBUG - Integration completed through    1 Jun  9   0: 0: 0
+2025-09-30 20:02:10,142 - isca - DEBUG - Integration completed through    1 Jun 10   0: 0: 0
+2025-09-30 20:02:55,402 - isca - DEBUG - Integration completed through    1 Jun 11   0: 0: 0
+2025-09-30 20:03:40,755 - isca - DEBUG - Integration completed through    1 Jun 12   0: 0: 0
+2025-09-30 20:04:26,049 - isca - DEBUG - Integration completed through    1 Jun 13   0: 0: 0
+2025-09-30 20:05:11,376 - isca - DEBUG - Integration completed through    1 Jun 14   0: 0: 0
+2025-09-30 20:05:56,723 - isca - DEBUG - Integration completed through    1 Jun 15   0: 0: 0
+2025-09-30 20:06:41,938 - isca - DEBUG - Integration completed through    1 Jun 16   0: 0: 0
+2025-09-30 20:07:27,269 - isca - DEBUG - Integration completed through    1 Jun 17   0: 0: 0
+2025-09-30 20:08:12,557 - isca - DEBUG - Integration completed through    1 Jun 18   0: 0: 0
+2025-09-30 20:08:57,811 - isca - DEBUG - Integration completed through    1 Jun 19   0: 0: 0
+2025-09-30 20:09:43,021 - isca - DEBUG - Integration completed through    1 Jun 20   0: 0: 0
+2025-09-30 20:10:28,248 - isca - DEBUG - Integration completed through    1 Jun 21   0: 0: 0
+2025-09-30 20:11:13,475 - isca - DEBUG - Integration completed through    1 Jun 22   0: 0: 0
+2025-09-30 20:11:58,691 - isca - DEBUG - Integration completed through    1 Jun 23   0: 0: 0
+2025-09-30 20:12:44,012 - isca - DEBUG - Integration completed through    1 Jun 24   0: 0: 0
+2025-09-30 20:13:29,203 - isca - DEBUG - Integration completed through    1 Jun 25   0: 0: 0
+2025-09-30 20:14:14,469 - isca - DEBUG - Integration completed through    1 Jun 26   0: 0: 0
+2025-09-30 20:14:59,833 - isca - DEBUG - Integration completed through    1 Jun 27   0: 0: 0
+2025-09-30 20:15:45,060 - isca - DEBUG - Integration completed through    1 Jun 28   0: 0: 0
+2025-09-30 20:16:30,339 - isca - DEBUG - Integration completed through    1 Jun 29   0: 0: 0
+2025-09-30 20:17:15,564 - isca - DEBUG - Integration completed through    1 Jun 30   0: 0: 0
+2025-09-30 20:18:00,890 - isca - DEBUG - Integration completed through    1 Jul  1   0: 0: 0
+2025-09-30 20:18:46,330 - isca - DEBUG - Integration completed through    1 Jul  2   0: 0: 0
+2025-09-30 20:19:32,149 - isca - DEBUG - Integration completed through    1 Jul  3   0: 0: 0
+2025-09-30 20:20:17,602 - isca - DEBUG - Integration completed through    1 Jul  4   0: 0: 0
+2025-09-30 20:21:03,157 - isca - DEBUG - Integration completed through    1 Jul  5   0: 0: 0
+2025-09-30 20:21:48,724 - isca - DEBUG - Integration completed through    1 Jul  6   0: 0: 0
+2025-09-30 20:22:34,377 - isca - DEBUG - Integration completed through    1 Jul  7   0: 0: 0
+2025-09-30 20:23:19,895 - isca - DEBUG - Integration completed through    1 Jul  8   0: 0: 0
+2025-09-30 20:24:05,480 - isca - DEBUG - Integration completed through    1 Jul  9   0: 0: 0
+2025-09-30 20:24:51,196 - isca - DEBUG - Integration completed through    1 Jul 10   0: 0: 0
+2025-09-30 20:25:36,710 - isca - DEBUG - Integration completed through    1 Jul 11   0: 0: 0
+2025-09-30 20:26:22,344 - isca - DEBUG - Integration completed through    1 Jul 12   0: 0: 0
+2025-09-30 20:27:07,912 - isca - DEBUG - Integration completed through    1 Jul 13   0: 0: 0
+2025-09-30 20:27:53,570 - isca - DEBUG - Integration completed through    1 Jul 14   0: 0: 0
+2025-09-30 20:28:39,197 - isca - DEBUG - Integration completed through    1 Jul 15   0: 0: 0
+2025-09-30 20:29:24,907 - isca - DEBUG - Integration completed through    1 Jul 16   0: 0: 0
+2025-09-30 20:30:10,469 - isca - DEBUG - Integration completed through    1 Jul 17   0: 0: 0
+2025-09-30 20:30:56,162 - isca - DEBUG - Integration completed through    1 Jul 18   0: 0: 0
+2025-09-30 20:31:41,810 - isca - DEBUG - Integration completed through    1 Jul 19   0: 0: 0
+2025-09-30 20:32:27,459 - isca - DEBUG - Integration completed through    1 Jul 20   0: 0: 0
+2025-09-30 20:33:13,130 - isca - DEBUG - Integration completed through    1 Jul 21   0: 0: 0
+2025-09-30 20:33:59,082 - isca - DEBUG - Integration completed through    1 Jul 22   0: 0: 0
+2025-09-30 20:34:44,945 - isca - DEBUG - Integration completed through    1 Jul 23   0: 0: 0
+2025-09-30 20:35:30,508 - isca - DEBUG - Integration completed through    1 Jul 24   0: 0: 0
+2025-09-30 20:35:45,151 - isca - DEBUG - PE, location, Textr(curr,future):   3: 216  6  7   251.528    99.839
+2025-09-30 20:35:45,151 - isca - DEBUG - PE, location, Uextr(curr,future):   3: 216  6  7   122.381   129.033
+2025-09-30 20:35:45,151 - isca - DEBUG - 
+2025-09-30 20:35:45,151 - isca - DEBUG - FATAL from PE    3: spectral_dynamics: temperatures out of valid range
+2025-09-30 20:35:45,151 - isca - DEBUG - 
+2025-09-30 20:35:45,151 - isca - DEBUG - Abort(1) on node 3 (rank 3 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 1) - process 3
+Exception in thread background thread for pid 1226877:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+2025-09-30 20:35:45,298 - isca - ERROR - Run 1 failed. See log for details.
+2025-09-30 20:35:45,298 - isca - ERROR - Error: ErrorReturnCode_1('\n\n  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run/run.sh\n\n  STDOUT:\n\n\n  STDERR:\n')
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 285, in run
+    proc.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_equatorial_width15rows_128x256_co2420/run/run.sh
+
+  STDOUT:
+
+
+  STDERR:
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 95, in <module>
+    exp.run(1, use_restart=False, num_cores=NCORES)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 299, in run
+    raise FailedRunError()
+isca.experiment.FailedRunError

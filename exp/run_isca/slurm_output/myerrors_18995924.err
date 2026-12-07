@@ -1,0 +1,41 @@
+2025-06-11 16:26:38,536 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-06-11 16:26:41,207 - isca - INFO - SOCRATES compilation disabled.
+2025-06-11 16:26:41,269 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-06-11 16:26:41,305 - isca - INFO - Running compiler
+2025-06-11 16:26:41,345 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-06-11 16:26:43,647 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-06-11 16:27:01,654 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-06-11 16:27:02,754 - isca - INFO - make: Nothing to be done for 'all'.
+2025-06-11 16:27:03,134 - isca - INFO - make: 'isca.x' is up to date.
+2025-06-11 16:27:03,136 - isca - INFO - Compilation complete.
+2025-06-11 16:27:03,239 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run'
+2025-06-11 16:27:06,384 - isca - INFO - Writing namelist to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/input.nml'
+2025-06-11 16:27:06,390 - isca - INFO - Writing field_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/field_table'
+2025-06-11 16:27:06,448 - isca - INFO - Writing diag_table to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/diag_table'
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/run_isca/./isca", line 51, in <module>
+    exp.run(1, use_restart=False, num_cores=args.num_cores)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/experiment.py", line 233, in run
+    sh.cp([filename, P(indir, os.path.split(filename)[1])])
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1511, in __call__
+    rc = self.__class__.RunningCommandCls(cmd, call_args, stdin, stdout, stderr)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 734, in __init__
+    self.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/cp input/.ipynb_checkpoints /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/northlandDryEraLandMask6/run/INPUT/.ipynb_checkpoints
+
+  STDOUT:
+
+
+  STDERR:
+/usr/bin/cp: -r not specified; omitting directory 'input/.ipynb_checkpoints'
+

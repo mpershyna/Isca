@@ -76,6 +76,7 @@ class CodeBase(Logger):
 
         # useful directory shortcuts
         self.workdir =  P(self.storedir, workdir)   # base for all codebase I/O actions
+        print(f'self.workdir in codebase.py is {self.workdir}')
         self.codedir =  P(self.workdir, 'code')     # where code is checked out / symlinked to directory
         self.srcdir  =  P(self.codedir, 'src')      # ISCA_CODE/src
         self.builddir = P(self.workdir, 'build', self.executable_name.split('.')[0])

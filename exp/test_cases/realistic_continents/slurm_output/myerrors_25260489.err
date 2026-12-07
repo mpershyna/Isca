@@ -1,0 +1,158 @@
+2025-07-18 17:02:38,453 - isca - WARNING - Environment variable GFDL_SOC not set, but this is only required if using SocratesCodebase. Setting to None
+2025-07-18 17:02:41,352 - isca - INFO - SOCRATES compilation disabled.
+2025-07-18 17:02:41,363 - isca - DEBUG - Making directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth2_co2480'
+2025-07-18 17:02:41,391 - isca - WARNING - Tried to remove run directory but it doesnt exist
+2025-07-18 17:02:41,405 - isca - INFO - Emptied run directory '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/experiment/realistic_continents_qflux_modified_GapWidth2_co2480/run'
+2025-07-18 17:02:41,471 - isca - INFO - Writing path_names to '/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names'
+2025-07-18 17:02:41,501 - isca - INFO - Running compiler
+2025-07-18 17:02:41,522 - isca - INFO - loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+2025-07-18 17:02:42,607 - isca - INFO - /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+2025-07-18 17:03:00,278 - isca - INFO - ......................................................................................................................................................................................................... Makefile is ready.
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:1: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:2: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:3: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:4: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:5: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:6: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:7: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:8: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:9: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:10: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:11: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:12: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:13: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:14: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,313 - isca - WARNING - Makefile:15: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:16: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:17: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:18: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:19: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:20: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:21: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:22: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:23: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:24: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:25: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:26: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:27: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:28: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:29: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:30: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:31: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:32: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:33: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:34: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:35: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:36: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:37: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:38: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:39: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:40: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:41: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:42: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:43: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:44: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:45: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:46: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:47: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:48: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:49: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:50: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:51: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:52: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:53: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,314 - isca - WARNING - Makefile:54: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:55: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:56: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:57: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:58: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:59: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:60: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:61: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:62: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:63: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:64: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:65: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:66: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:67: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:68: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:69: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:70: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:71: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:72: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:73: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:74: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:75: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:76: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:77: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:78: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:79: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:80: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:81: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,315 - isca - WARNING - Makefile:82: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,316 - isca - WARNING - Makefile:83: warning: NUL character seen; rest of line ignored
+2025-07-18 17:03:00,316 - isca - INFO - Makefile:84: *** missing separator.  Stop.
+2025-07-18 17:03:00,316 - isca - INFO - ERROR: mkmf failed for isca.x
+Exception in thread background thread for pid 1843701:
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 1009, in _bootstrap_inner
+    self.run()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/threading.py", line 946, in run
+    self._target(*self._args, **self._kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 1642, in wrap
+    fn(*rgs, **kwargs)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2647, in background_thread
+    handle_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 2338, in fn
+    return self.command.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/compile.sh
+
+  STDOUT:
+loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+......................................................................................................................................................................................................... Makefile is ready.
+Makefile:1: warning: NUL character seen; rest of line ignored
+Makefile:2: warning: NUL character seen; rest of line ignored
+Makefile:3: warning: NUL character seen; rest of line ignored
+Makefile:4: warning: NUL character seen; rest of line ignored
+Makefile:5: warning: NUL character seen; rest of line ignored
+Makefile:6: warning: NUL character s... (4947 more, please see e.stdout)
+
+  STDERR:
+
+Traceback (most recent call last):
+  File "/n/home01/mpershyna/test_ISCA/Isca/exp/test_cases/realistic_continents/realistic_continents_variable_qflux_modified.py", line 73, in <module>
+    cb.compile()  # compile the source code to working directory $GFDL_WORK/codebase
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 38, in _useworkdir
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/helpers.py", line 22, in _destructive
+    return fn(*args, **kwargs)
+  File "/n/home01/mpershyna/test_ISCA/Isca/src/extra/python/isca/codebase.py", line 281, in compile
+    for line in sh.bash(P(self.builddir, 'compile.sh'), _iter=True, _err_to_out=True):
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 879, in __next__
+    self.wait()
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 796, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/n/home01/mpershyna/.conda/envs/isca_env/lib/python3.10/site-packages/sh.py", line 823, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash /n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/compile.sh
+
+  STDOUT:
+loadmodules for Isca on Harvard FASRC Cluster Cannon/Odyssey
+/n/home01/mpershyna/mpershyna_netscratch/GFDL_ISCA/work/codebase/_n_home01_mpershyna_test_ISCA_Isca/build/isca/path_names
+......................................................................................................................................................................................................... Makefile is ready.
+Makefile:1: warning: NUL character seen; rest of line ignored
+Makefile:2: warning: NUL character seen; rest of line ignored
+Makefile:3: warning: NUL character seen; rest of line ignored
+Makefile:4: warning: NUL character seen; rest of line ignored
+Makefile:5: warning: NUL character seen; rest of line ignored
+Makefile:6: warning: NUL character s... (4947 more, please see e.stdout)
+
+  STDERR:
+
